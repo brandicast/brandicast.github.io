@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 資安防護：避免洩漏來源網址與觸發防盜連 -->
+    <meta name="referrer" content="no-referrer">
+    <!-- 資安防護：CSP 嚴格限制僅能載入 Wikimedia Commons 與 Picsum/Unsplash 網域 -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' https://upload.wikimedia.org https://picsum.photos https://fastly.picsum.photos data:; connect-src 'self' https://commons.wikimedia.org;">
+    <title>Welcome</title>
+    <style>
+        :root {
+            --text-color: rgba(255, 255, 255, 0.92);
+            --text-muted: rgba(255, 255, 255, 0.72);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+            /* Safeguard 第三層：預設質感深色漸層背景（完全離線時也不會白畫面） */
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+            color: var(--text-color);
+        }
+
+        /* 全螢幕背景圖層 */
+        #bg-image {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            opacity: 0;
+            transition: opacity 1.2s ease-in-out;
+            z-index: 1;
+        }
+
+        #bg-image.loaded {
+            opacity: 1;
+        }
+
+        /* 柔和暗角遮罩，確保前景文字在任何亮色照片上都清晰可讀 */
+        .overlay {
+            position: fixed;
+            inset: 0;
+            background: linear-gradient(
+                to bottom,
+                rgba(0, 0, 0, 0.15) 0%,
+                rgba(0, 0, 0, 0.05) 50%,
+                rgba(0, 0, 0, 0.65) 100%
+            );
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        /* 中央極簡時鐘與問候 */
+        .center-content {
+            position: fixed;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 3;
+            text-align: center;
+            text-shadow: 0 2px 16px rgba(0, 0, 0, 0.45);
+            pointer-events: none;
+            user-select: none;
+        }
+
+        #clock {
+            font-size: clamp(3.5rem, 8vw, 6.5rem);
+            font-weight: 300;
+            letter-spacing: 0.04em;
+            line-height: 1.05;
+        }
+
+        #date-info {
+            font-size: clamp(1rem, 2vw, 1.25rem);
+            font-weight: 400;
+            margin-top: 0.6rem;
+            color: var(--text-color);
+            letter-spacing: 0.08em;
+        }
+
+        /* 右下角照片出處與授權資訊 */
+        .photo-caption {
+            position: fixed;
+            bottom: 24px;
+            right: 28px;
+            max-width: min(500px, 85vw);
+            text-align: right;
+            z-index: 3;
+            text-shadow: 0 1px 6px rgba(0, 0, 0, 0.75);
+            opacity: 0;
+            transition: opacity 0.8s ease;
+        }
+
+        .photo-caption.visible {
+            opacity: 1;
+        }
+
+        .photo-title {
+            font-size: 0.9rem;
+            font-weight: 500;
+            line-height: 1.4;
+        }
+
+        .photo-meta {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            margin-top: 3px;
+        }
+
+        .photo-meta a {
+            color: var(--text-muted);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        .photo-meta a:hover {
+            color: var(--text-color);
+        }
+    </style>
+</head>
+<body>
+
+    <img id="bg-image" alt="Daily Featured Wallpaper" referrerpolicy="no-referrer">
+    <div class="overlay"></div>
+
+    <main class="center-content">
+        <div id="clock">--:--</div>
+        <div id="date-info"></div>
+    </main>
+
+    <footer class="photo-caption" id="caption-box">
+        <div class="photo-title" id="photo-title"></div>
+        <div class="photo-meta" id="photo-meta"></div>
+    </footer>
+
+    <script>
+        (function () {
+            'use strict';
+
+            // 常見節日與二十四節氣對照表
+            const SPECIAL_DAYS = {
+                '01-01': '元旦',
+                '01-05': '小寒',
+                '01-20': '大寒',
+                '02-04': '立春',
+                '02-14': '情人節',
+                '02-19': '雨水',
+                '02-28': '和平紀念日',
+                '03-05': '驚蟄',
+                '03-20': '春分',
+                '04-04': '兒童節',
+                '04-05': '清明',
+                '04-20': '穀雨',
+                '05-01': '勞動節',
+                '05-05': '立夏',
+                '05-21': '小滿',
+                '06-05': '芒種',
+                '06-21': '夏至',
+                '07-07': '小暑',
+                '07-22': '大暑',
+                '08-07': '立秋',
+                '08-08': '父親節',
+                '08-23': '處暑',
+                '09-07': '白露',
+                '09-23': '秋分',
+                '10-08': '寒露',
+                '10-10': '國慶日',
+                '10-23': '霜降',
+                '10-31': '萬聖節',
+                '11-07': '立冬',
+                '11-22': '小雪',
+                '12-07': '大雪',
+                '12-21': '冬至',
+                '12-24': '平安夜',
+                '12-25': '聖誕節',
+                '12-31': '跨年夜'
+            };
+
+            function pad(n) {
+                return String(n).padStart(2, '0');
+            }
+
+            // 更新時鐘與日期
+            function updateClock() {
+                const now = new Date();
+                const hours = pad(now.getHours());
+                const minutes = pad(now.getMinutes());
+                document.getElementById('clock').textContent = `${hours}:${minutes}`;
+
+                const month = pad(now.getMonth() + 1);
+                const day = pad(now.getDate());
+                const weekdays = ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'];
+                const weekday = weekdays[now.getDay()];
+                const special = SPECIAL_DAYS[`${month}-${day}`];
+
+                const dateText = `${now.getFullYear()} 年 ${month} 月 ${day} 日 · ${weekday}` + (special ? ` · ${special}` : '');
+                document.getElementById('date-info').textContent = dateText;
+            }
+
+            // 載入圖片（含逾時與錯誤防護）
+            function loadImageWithSafeguard(url, onSuccess, onError, timeoutMs = 10000) {
+                const imgEl = document.getElementById('bg-image');
+                const loader = new Image();
+                let settled = false;
+
+                const timer = setTimeout(() => {
+                    if (!settled) {
+                        settled = true;
+                        loader.src = '';
+                        onError('timeout');
+                    }
+                }, timeoutMs);
+
+                loader.referrerPolicy = 'no-referrer';
+                loader.onload = () => {
+                    if (settled) return;
+                    settled = true;
+                    clearTimeout(timer);
+                    imgEl.src = url;
+                    imgEl.classList.add('loaded');
+                    if (onSuccess) onSuccess();
+                };
+                loader.onerror = () => {
+                    if (settled) return;
+                    settled = true;
+                    clearTimeout(timer);
+                    onError('error');
+                };
+                loader.src = url;
+            }
+
+            function showCaption(title, metaText, sourceUrl) {
+                if (!title) return;
+                document.getElementById('photo-title').textContent = title;
+                const metaEl = document.getElementById('photo-meta');
+                metaEl.textContent = '';
+
+                if (sourceUrl && sourceUrl.startsWith('https://')) {
+                    const link = document.createElement('a');
+                    link.href = sourceUrl;
+                    link.target = '_blank';
+                    link.rel = 'noopener noreferrer';
+                    link.textContent = metaText || '查看來源與授權資訊';
+                    metaEl.appendChild(link);
+                } else {
+                    metaEl.textContent = metaText || '';
+                }
+
+                document.getElementById('caption-box').classList.add('visible');
+            }
+
+            // Safeguard 第二層備援：Picsum Photos（Unsplash 免費授權圖源）
+            function loadFallbackWallpaper(todayKey) {
+                const width = Math.max(window.innerWidth, 1280);
+                const height = Math.max(window.innerHeight, 720);
+                const fallbackUrl = `https://picsum.photos/seed/${todayKey}/${width}/${height}`;
+
+                loadImageWithSafeguard(
+                    fallbackUrl,
+                    () => {
+                        showCaption(
+                            'Daily Featured Photography',
+                            `Unsplash / Picsum Photos · ${todayKey}`,
+                            'https://picsum.photos/'
+                        );
+                    },
+                    () => {
+                        // 第三層 Safeguard：維持深色 CSS 漸層背景
+                        console.info('External wallpaper sources unavailable; keeping gradient background.');
+                    },
+                    8000
+                );
+            }
+
+            // 清理 HTML 標籤（用於 Wikimedia API 回傳的授權/標題文字）
+            function stripHtml(html) {
+                const tmp = document.createElement('div');
+                tmp.innerHTML = html || '';
+                return (tmp.textContent || tmp.innerText || '').trim();
+            }
+
+            // Safeguard 第一層主力：Wikimedia Commons 每日精選圖片（CC / Public Domain）
+            async function loadDailyWallpaper() {
+                const now = new Date();
+                const year = now.getFullYear();
+                const month = pad(now.getMonth() + 1);
+                const day = pad(now.getDate());
+                const todayKey = `${year}-${month}-${day}`;
+
+                // 檢查當日快取
+                try {
+                    const cached = JSON.parse(localStorage.getItem('daily_bg_cc_cache') || 'null');
+                    if (cached && cached.date === todayKey && cached.url) {
+                        loadImageWithSafeguard(
+                            cached.url,
+                            () => showCaption(cached.title, cached.meta, cached.sourceUrl),
+                            () => loadFallbackWallpaper(todayKey),
+                            10000
+                        );
+                        return;
+                    }
+                } catch (_) {}
+
+                // 使用 Wikimedia 官方 API 查詢當日的 PotD（Picture of the Day）檔案名稱與原圖資訊
+                const templateTitle = `Template:Potd/${todayKey}`;
+                const apiUrl = `https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=images&titles=${encodeURIComponent(templateTitle)}&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1920&gimlimit=1`;
+
+                const controller = new AbortController();
+                const fetchTimer = setTimeout(() => controller.abort(), 6000);
+
+                try {
+                    const res = await fetch(apiUrl, { signal: controller.signal, mode: 'cors' });
+                    clearTimeout(fetchTimer);
+
+                    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                    const data = await res.json();
+
+                    const pages = data && data.query && data.query.pages;
+                    if (!pages) throw new Error('No PotD found');
+
+                    const firstPage = Object.values(pages)[0];
+                    const info = firstPage && firstPage.imageinfo && firstPage.imageinfo[0];
+                    const imgUrl = info && (info.thumburl || info.url);
+
+                    if (!imgUrl || !imgUrl.startsWith('https://')) {
+                        throw new Error('Invalid image URL');
+                    }
+
+                    const ext = info.extmetadata || {};
+                    const rawTitle = firstPage.title ? firstPage.title.replace(/^File:/, '').replace(/\.[^/.]+$/, '') : 'Wikimedia 每日精選';
+                    const title = stripHtml((ext.ObjectName && ext.ObjectName.value) || rawTitle).slice(0, 80);
+                    const artist = stripHtml(ext.Artist && ext.Artist.value).slice(0, 40);
+                    const license = stripHtml(ext.LicenseShortName && ext.LicenseShortName.value) || 'CC / Public Domain';
+                    const meta = `Wikimedia Commons · ${license}` + (artist ? ` · ${artist}` : '');
+                    const sourceUrl = info.descriptionurl || 'https://commons.wikimedia.org/';
+
+                    try {
+                        localStorage.setItem('daily_bg_cc_cache', JSON.stringify({
+                            date: todayKey,
+                            url: imgUrl,
+                            title: title,
+                            meta: meta,
+                            sourceUrl: sourceUrl
+                        }));
+                    } catch (_) {}
+
+                    loadImageWithSafeguard(
+                        imgUrl,
+                        () => showCaption(title, meta, sourceUrl),
+                        () => loadFallbackWallpaper(todayKey),
+                        10000
+                    );
+                } catch (_) {
+                    clearTimeout(fetchTimer);
+                    loadFallbackWallpaper(todayKey);
+                }
+            }
+
+            // 啟動
+            updateClock();
+            setInterval(updateClock, 15000);
+            loadDailyWallpaper();
+        })();
+    </script>
+</body>
+</html>
