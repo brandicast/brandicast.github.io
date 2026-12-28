@@ -1,6 +1,6 @@
 /* ==========================================================================
    Bicasa Official Site — Warm-Slate & Daylight Design System
-   Aligned with Bicasa v0.3.2 default theme (warm-slate) and daylight mode
+   Aligned with Bicasa v0.3.3 default theme (warm-slate) and daylight mode
    Zero external dependencies · Strictly relative assets · WCAG AA compliant
    ========================================================================== */
 
@@ -72,7 +72,7 @@
   --doc-max: 840px;
 }
 
-/* Daylight (Light Theme) aligned with Bicasa v0.3.2 daylight palette */
+/* Daylight (Light Theme) aligned with Bicasa v0.3.3 daylight palette */
 html[data-theme="daylight"] {
   color-scheme: light;
 

@@ -24,9 +24,9 @@
       "meta.title.license": "License & Third-Party Notices — Bicasa",
       "meta.desc.license":
         "Bicasa Freeware End User License Agreement (EULA), optional InsightFace model notice, and third-party open-source component acknowledgments.",
-      "meta.title.download": "Download Bicasa for Windows (v0.3.2)",
+      "meta.title.download": "Download Bicasa for Windows (v0.3.3)",
       "meta.desc.download":
-        "Choose your preferred Bicasa v0.3.2 Windows installer (NSIS setup wizard or Traditional Chinese / English MSI) with direct GitHub Releases downloads and SHA-256 checksums.",
+        "Choose your preferred Bicasa v0.3.3 Windows installer (NSIS setup wizard or Traditional Chinese / English MSI) with direct GitHub Releases downloads and SHA-256 checksums.",
 
       /* Navigation & Common Chrome */
       "common.skip": "Skip to content",
@@ -52,7 +52,7 @@
       "hero.title": "A modern darkroom for your local & NAS photo library.",
       "hero.subtitle":
         "Inspired by classic Picasa, Bicasa delivers instant browsing across thousands of folders, optional offline AI face recognition, and non-destructive editing — keeping every photo strictly on your own drives.",
-      "hero.ctaDownload": "Download for Windows (v0.3.2)",
+      "hero.ctaDownload": "Download for Windows (v0.3.3)",
       "hero.ctaStore": "Microsoft Store (Coming Soon)",
       "hero.meta": "Provides .msi and setup.exe (64-bit x64) · No account required",
 
@@ -133,15 +133,15 @@
       "dec.heifFormats": "HEIC / HEIF image decoding & previews",
       "dec.rawFormats": "Fallback decoding for RAW files without embedded preview",
 
-      "smart.title": "Windows Defender SmartScreen Notice (Unsigned v0.3.2 Installers)",
+      "smart.title": "Windows Defender SmartScreen Notice (Unsigned v0.3.3 Installers)",
       "smart.body":
-        "The direct v0.3.2 installers (.msi / setup.exe) do not yet carry a commercial Code Signing Certificate, so Windows may display an “Unknown publisher” warning on first launch. Please verify the SHA-256 checksum against the GitHub Releases notes before running:",
+        "The direct v0.3.3 installers (.msi / setup.exe) do not yet carry a commercial Code Signing Certificate, so Windows may display an “Unknown publisher” warning on first launch. Please verify the SHA-256 checksum against the GitHub Releases notes before running:",
       "smart.codeLabel": "PowerShell SHA-256 Verification",
       "smart.copy": "Copy",
       "smart.copied": "Copied",
       "smart.foot":
         "After confirming the hash matches, click “More info → Run anyway” to proceed. An officially Microsoft-signed version will follow once Bicasa launches on the Microsoft Store.",
-      "download.ctaPrimary": "Choose Installer & Download (v0.3.2)",
+      "download.ctaPrimary": "Choose Installer & Download (v0.3.3)",
       "download.ctaAllReleases": "View GitHub Releases",
       "download.ctaPrivacy": "Read Privacy Policy",
 
@@ -150,7 +150,7 @@
       "dl.lead":
         "Choose the Windows installer package that fits your preference. Every download is served directly from the public GitHub Releases page.",
       "dl.metaVerLabel": "Version:",
-      "dl.metaVer": "v0.3.2",
+      "dl.metaVer": "v0.3.3",
       "dl.metaPlatformLabel": "Platform:",
       "dl.metaPlatform": "Windows 10 / 11 (64-bit x64)",
       "dl.metaLicenseLabel": "License:",
@@ -161,21 +161,21 @@
       "dl.opt1.title": "Standard Setup Wizard",
       "dl.opt1.desc":
         "Best choice for most users. Built-in zh-TW / English selector and an optional uninstaller checkbox to remove default app data (never deletes your photo library or custom cache folder).",
-      "dl.opt1.size": "Size: 19.1 MB · 64-bit x64",
+      "dl.opt1.size": "Size: 19.3 MB · 64-bit x64",
       "dl.opt1.btn": "Download setup.exe",
 
       "dl.opt2.type": "WiX Windows Installer",
       "dl.opt2.title": "MSI Package (繁體中文)",
       "dl.opt2.desc":
         "Native WiX Windows Installer (.msi) with a Traditional Chinese setup interface. Convenient for standard MSI deployment.",
-      "dl.opt2.size": "Size: 24.1 MB · 64-bit x64",
+      "dl.opt2.size": "Size: 24.2 MB · 64-bit x64",
       "dl.opt2.btn": "Download zh-TW.msi",
 
       "dl.opt3.type": "WiX Windows Installer",
       "dl.opt3.title": "MSI Package (English)",
       "dl.opt3.desc":
         "Native WiX Windows Installer (.msi) with an English setup interface. Convenient for standard MSI deployment.",
-      "dl.opt3.size": "Size: 24.1 MB · 64-bit x64",
+      "dl.opt3.size": "Size: 24.2 MB · 64-bit x64",
       "dl.opt3.btn": "Download en-US.msi",
 
       "dl.storeNote": "Officially signed version with OS auto-updates",
@@ -194,7 +194,7 @@
       "privacy.metaDateLabel": "Effective Date:",
       "privacy.metaDate": "2026-12-28",
       "privacy.metaAppLabel": "Application:",
-      "privacy.metaApp": "Bicasa (Windows Desktop, v0.3.2)",
+      "privacy.metaApp": "Bicasa (Windows Desktop, v0.3.3)",
       "privacy.metaPubLabel": "Publisher:",
       "privacy.metaPub": "brandicast",
 
@@ -265,7 +265,7 @@
       "license.lead":
         "Bicasa is provided as freeware for personal, non-commercial use. This page summarizes the Bicasa EULA, optional AI model terms, and major third-party open-source components.",
       "license.metaVerLabel": "Version:",
-      "license.metaVer": "v0.3.2",
+      "license.metaVer": "v0.3.3",
       "license.metaTypeLabel": "License:",
       "license.metaType": "Freeware (Personal, Non-Commercial Use)",
       "license.metaPubLabel": "Copyright:",
@@ -338,9 +338,9 @@
       "meta.title.license": "授權條款與第三方聲明 — Bicasa",
       "meta.desc.license":
         "Bicasa 免費專有軟體授權條款（Freeware EULA）、選用 InsightFace 模型聲明與主要第三方開源元件致謝。",
-      "meta.title.download": "下載 Bicasa Windows 版（v0.3.2）",
+      "meta.title.download": "下載 Bicasa Windows 版（v0.3.3）",
       "meta.desc.download":
-        "選擇適合你的 Bicasa v0.3.2 Windows 安裝檔（NSIS 安裝精靈或繁體中文／英文 MSI），由 GitHub Releases 直連下載並附 SHA-256 校驗碼。",
+        "選擇適合你的 Bicasa v0.3.3 Windows 安裝檔（NSIS 安裝精靈或繁體中文／英文 MSI），由 GitHub Releases 直連下載並附 SHA-256 校驗碼。",
 
       /* Navigation & Common Chrome */
       "common.skip": "跳至主要內容",
@@ -366,7 +366,7 @@
       "hero.title": "為本機與 NAS 相片庫打造的現代暗房。",
       "hero.subtitle":
         "致敬經典 Picasa 的輕快直覺體驗，在數千個資料夾之間秒速瀏覽，搭配可選離線 AI 人臉辨識與非破壞性編輯——每一張照片永遠只留在你自己的硬碟裡。",
-      "hero.ctaDownload": "下載 Windows 版（v0.3.2）",
+      "hero.ctaDownload": "下載 Windows 版（v0.3.3）",
       "hero.ctaStore": "Microsoft Store（即將上架）",
       "hero.meta": "提供 .msi 與 setup.exe（64-bit x64）· 無須註冊帳號",
 
@@ -446,15 +446,15 @@
       "dec.heifFormats": "HEIC / HEIF 影像解碼與預覽",
       "dec.rawFormats": "無內嵌預覽 RAW 檔案的備援解碼器",
 
-      "smart.title": "Windows SmartScreen 提示說明（v0.3.2 未簽章安裝檔）",
+      "smart.title": "Windows SmartScreen 提示說明（v0.3.3 未簽章安裝檔）",
       "smart.body":
-        "v0.3.2 本機安裝檔（.msi / setup.exe）尚未購買商業程式碼簽章憑證，下載後首次開啟可能會出現「Windows 已保護您的電腦 / 未知的發行者」提示。請先於 PowerShell 比對官方發布頁的 SHA-256 校驗碼：",
+        "v0.3.3 本機安裝檔（.msi / setup.exe）尚未購買商業程式碼簽章憑證，下載後首次開啟可能會出現「Windows 已保護您的電腦 / 未知的發行者」提示。請先於 PowerShell 比對官方發布頁的 SHA-256 校驗碼：",
       "smart.codeLabel": "PowerShell SHA-256 完整性校驗",
       "smart.copy": "複製指令",
       "smart.copied": "已複製",
       "smart.foot":
         "確認校驗碼完全相符後，點擊提示視窗中的「其他資訊 → 仍要執行」即可繼續安裝。未來正式上架 Microsoft Store 後，將提供微軟官方數位簽章版本。",
-      "download.ctaPrimary": "選擇安裝檔並下載（v0.3.2）",
+      "download.ctaPrimary": "選擇安裝檔並下載（v0.3.3）",
       "download.ctaAllReleases": "查看 GitHub Releases",
       "download.ctaPrivacy": "檢視隱私權政策",
 
@@ -463,7 +463,7 @@
       "dl.lead":
         "請選擇適合你的 Windows 安裝檔版本。所有檔案皆直接由公開的 GitHub Releases 提供下載。",
       "dl.metaVerLabel": "目前版本：",
-      "dl.metaVer": "v0.3.2",
+      "dl.metaVer": "v0.3.3",
       "dl.metaPlatformLabel": "支援平台：",
       "dl.metaPlatform": "Windows 10 / 11（64-bit x64）",
       "dl.metaLicenseLabel": "授權類型：",
@@ -474,21 +474,21 @@
       "dl.opt1.title": "標準安裝精靈",
       "dl.opt1.desc":
         "適合大多數使用者。內建繁中／英文選擇器，解除安裝時可勾選一併清除預設 App 資料（絕不會刪除相片圖庫或自訂快取資料夾）。",
-      "dl.opt1.size": "檔案大小：19.1 MB · 64-bit x64",
+      "dl.opt1.size": "檔案大小：19.3 MB · 64-bit x64",
       "dl.opt1.btn": "下載 setup.exe",
 
       "dl.opt2.type": "WiX Windows Installer",
       "dl.opt2.title": "MSI 安裝檔（繁體中文）",
       "dl.opt2.desc":
         "原生 WiX Windows Installer（.msi）套件，採繁體中文安裝介面，適合習慣使用標準 MSI 部署的使用者。",
-      "dl.opt2.size": "檔案大小：24.1 MB · 64-bit x64",
+      "dl.opt2.size": "檔案大小：24.2 MB · 64-bit x64",
       "dl.opt2.btn": "下載 zh-TW.msi",
 
       "dl.opt3.type": "WiX Windows Installer",
       "dl.opt3.title": "MSI 安裝檔（English）",
       "dl.opt3.desc":
         "原生 WiX Windows Installer（.msi）套件，採英文安裝介面，適合習慣使用標準 MSI 部署的使用者。",
-      "dl.opt3.size": "檔案大小：24.1 MB · 64-bit x64",
+      "dl.opt3.size": "檔案大小：24.2 MB · 64-bit x64",
       "dl.opt3.btn": "下載 en-US.msi",
 
       "dl.storeNote": "微軟官方簽章版本，支援系統自動更新",
@@ -507,7 +507,7 @@
       "privacy.metaDateLabel": "生效日期：",
       "privacy.metaDate": "2026-12-28",
       "privacy.metaAppLabel": "應用程式：",
-      "privacy.metaApp": "Bicasa（Windows 桌面應用程式，v0.3.2）",
+      "privacy.metaApp": "Bicasa（Windows 桌面應用程式，v0.3.3）",
       "privacy.metaPubLabel": "發行商：",
       "privacy.metaPub": "brandicast",
 
@@ -577,7 +577,7 @@
       "license.lead":
         "Bicasa 採免費專有軟體授權（Freeware），僅供個人非商業使用。本頁彙整 EULA 條款、選用 AI 模型說明與主要第三方開源元件致謝。",
       "license.metaVerLabel": "版本：",
-      "license.metaVer": "v0.3.2",
+      "license.metaVer": "v0.3.3",
       "license.metaTypeLabel": "授權類型：",
       "license.metaType": "免費專有軟體（個人非商業使用）",
       "license.metaPubLabel": "版權所有：",

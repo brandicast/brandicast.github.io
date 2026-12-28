@@ -1,6 +1,6 @@
 # Bicasa Official Static Website
 
-Pure static HTML5 / CSS3 / Vanilla JS website for **Bicasa** (`v0.3.2`) — zero build step, zero external CDNs, zero Google Fonts, and zero tracking scripts. Designed to be published as the `/bicasa/` subdirectory inside the `brandicast/brandicast.github.io` GitHub Pages repository.
+Pure static HTML5 / CSS3 / Vanilla JS website for **Bicasa** (`v0.3.3`) — zero build step, zero external CDNs, zero Google Fonts, and zero tracking scripts. Designed to be published as the `/bicasa/` subdirectory inside the `brandicast/brandicast.github.io` GitHub Pages repository.
 
 ## Production URLs
 
