@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Download Bicasa for Windows (v0.3.2)</title>
+    <meta
+      name="description"
+      content="Choose your preferred Bicasa v0.3.2 Windows installer (NSIS setup wizard or Traditional Chinese / English MSI) with direct GitHub Releases downloads and SHA-256 checksums."
+    />
+    <meta name="theme-color" content="#161514" />
+    <link rel="icon" href="../assets/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon-64.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+    <link rel="stylesheet" href="../assets/styles.css" />
+    <script src="../assets/i18n.js" defer></script>
+  </head>
+  <body data-page="download">
+    <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="../" data-i18n-aria="aria.home" aria-label="Bicasa home">
+          <img src="../assets/icon-256.png" alt="" width="30" height="30" />
+          <span>Bicasa</span>
+          <span class="brand-version">v0.3.2</span>
+        </a>
+
+        <nav class="nav-desktop" data-i18n-aria="aria.nav" aria-label="Primary navigation">
+          <a class="nav-link" href="../#features" data-i18n="nav.features">Features</a>
+          <a class="nav-link" href="./" aria-current="page" data-i18n="nav.download">Download</a>
+          <a class="nav-link" href="../privacy/" data-i18n="nav.privacy">Privacy Policy</a>
+          <a class="nav-link" href="../license/" data-i18n="nav.license">License</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="theme-toggle"
+            data-theme-toggle
+            data-i18n-aria="aria.themeToggle"
+            aria-label="Switch between warm-slate dark and daylight light theme"
+            aria-pressed="false"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+            </svg>
+          </button>
+
+          <div class="lang-toggle" role="group" data-i18n-aria="aria.langSwitch" aria-label="Language switcher">
+            <button type="button" class="lang-btn" data-lang="zh-TW" aria-pressed="false">繁中</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          </div>
+
+          <button
+            type="button"
+            class="menu-toggle"
+            data-menu-toggle
+            data-i18n-aria="aria.menuOpen"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="nav-mobile" data-mobile-nav data-i18n-aria="aria.nav" aria-label="Primary navigation">
+        <div class="nav-mobile-links">
+          <a class="nav-link" href="../#features" data-i18n="nav.features">Features</a>
+          <a class="nav-link" href="./" aria-current="page" data-i18n="nav.download">Download</a>
+          <a class="nav-link" href="../privacy/" data-i18n="nav.privacy">Privacy Policy</a>
+          <a class="nav-link" href="../license/" data-i18n="nav.license">License</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" class="doc-page">
+      <div class="download-page-container">
+        <a class="doc-back" href="../">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m15 18-6-6 6-6" />
+          </svg>
+          <span data-i18n="doc.backHome">Back to Bicasa Home</span>
+        </a>
+
+        <header class="doc-header">
+          <div class="doc-title-row">
+            <img class="doc-header-icon" src="../assets/icon-256.png" alt="Bicasa logo" width="38" height="38" />
+            <h1 class="doc-title" data-i18n="dl.title">Download Bicasa</h1>
+          </div>
+          <p class="doc-lead" data-i18n="dl.lead">
+            Choose the Windows installer package that fits your preference. Every download is served directly from the public GitHub Releases page.
+          </p>
+          <div class="doc-meta-strip">
+            <span><strong data-i18n="dl.metaVerLabel">Version:</strong> <span data-i18n="dl.metaVer">v0.3.2</span></span>
+            <span><strong data-i18n="dl.metaPlatformLabel">Platform:</strong> <span data-i18n="dl.metaPlatform">Windows 10 / 11 (64-bit x64)</span></span>
+            <span><strong data-i18n="dl.metaLicenseLabel">License:</strong> <span data-i18n="dl.metaLicense">Freeware · Personal Use</span></span>
+          </div>
+        </header>
+
+        <!-- Installer Selection Cards -->
+        <section class="download-subsection" aria-labelledby="installer-heading">
+          <h2 id="installer-heading" class="sr-only" data-i18n="dl.title">Download Bicasa</h2>
+          <div class="installer-grid">
+            <!-- Recommended: NSIS setup.exe -->
+            <article class="installer-card is-recommended">
+              <div class="installer-top">
+                <span class="installer-type" data-i18n="dl.opt1.type">NSIS Installer</span>
+                <span class="recommended-pill" data-i18n="dl.opt1.badge">Recommended</span>
+              </div>
+              <h3 class="installer-title" data-i18n="dl.opt1.title">Standard Setup Wizard</h3>
+              <p class="installer-desc" data-i18n="dl.opt1.desc">
+                Best choice for most users. Built-in zh-TW / English selector and an optional uninstaller checkbox to remove default app data (never deletes your photo library or custom cache folder).
+              </p>
+              <div class="installer-meta">
+                <span class="installer-filename">Bicasa_0.3.2_x64-setup.exe</span>
+                <span data-i18n="dl.opt1.size">Size: 19.1 MB · 64-bit x64</span>
+              </div>
+              <a
+                class="btn-primary"
+                href="https://github.com/brandicast/bicasa/releases/download/v0.3.2/Bicasa_0.3.2_x64-setup.exe"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12" />
+                  <path d="m7 10 5 5 5-5" />
+                  <path d="M5 21h14" />
+                </svg>
+                <span data-i18n="dl.opt1.btn">Download setup.exe</span>
+              </a>
+            </article>
+
+            <!-- MSI zh-TW -->
+            <article class="installer-card">
+              <div class="installer-top">
+                <span class="installer-type" data-i18n="dl.opt2.type">WiX Windows Installer</span>
+              </div>
+              <h3 class="installer-title" data-i18n="dl.opt2.title">MSI Package (繁體中文)</h3>
+              <p class="installer-desc" data-i18n="dl.opt2.desc">
+                Native WiX Windows Installer (.msi) with a Traditional Chinese setup interface. Convenient for standard MSI deployment.
+              </p>
+              <div class="installer-meta">
+                <span class="installer-filename">Bicasa_0.3.2_x64_zh-TW.msi</span>
+                <span data-i18n="dl.opt2.size">Size: 24.1 MB · 64-bit x64</span>
+              </div>
+              <a
+                class="btn-secondary"
+                href="https://github.com/brandicast/bicasa/releases/download/v0.3.2/Bicasa_0.3.2_x64_zh-TW.msi"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12" />
+                  <path d="m7 10 5 5 5-5" />
+                  <path d="M5 21h14" />
+                </svg>
+                <span data-i18n="dl.opt2.btn">Download zh-TW.msi</span>
+              </a>
+            </article>
+
+            <!-- MSI en-US -->
+            <article class="installer-card">
+              <div class="installer-top">
+                <span class="installer-type" data-i18n="dl.opt3.type">WiX Windows Installer</span>
+              </div>
+              <h3 class="installer-title" data-i18n="dl.opt3.title">MSI Package (English)</h3>
+              <p class="installer-desc" data-i18n="dl.opt3.desc">
+                Native WiX Windows Installer (.msi) with an English setup interface. Convenient for standard MSI deployment.
+              </p>
+              <div class="installer-meta">
+                <span class="installer-filename">Bicasa_0.3.2_x64_en-US.msi</span>
+                <span data-i18n="dl.opt3.size">Size: 24.1 MB · 64-bit x64</span>
+              </div>
+              <a
+                class="btn-secondary"
+                href="https://github.com/brandicast/bicasa/releases/download/v0.3.2/Bicasa_0.3.2_x64_en-US.msi"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12" />
+                  <path d="m7 10 5 5 5-5" />
+                  <path d="M5 21h14" />
+                </svg>
+                <span data-i18n="dl.opt3.btn">Download en-US.msi</span>
+              </a>
+            </article>
+          </div>
+
+          <div class="alt-channels">
+            <div class="alt-channels-left">
+              <span class="alt-store-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="8" height="8" rx="1" />
+                  <rect x="13" y="3" width="8" height="8" rx="1" />
+                  <rect x="3" y="13" width="8" height="8" rx="1" />
+                  <rect x="13" y="13" width="8" height="8" rx="1" />
+                </svg>
+                <span data-i18n="hero.ctaStore">Microsoft Store (Coming Soon)</span>
+              </span>
+              <span class="alt-store-note" data-i18n="dl.storeNote">Officially signed version with OS auto-updates</span>
+            </div>
+
+            <a
+              class="alt-history-link"
+              href="https://github.com/brandicast/bicasa/releases"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-i18n="dl.allVersions">View all versions &amp; release notes on GitHub</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg>
+            </a>
+          </div>
+        </section>
+
+        <!-- SHA-256 Checksums & SmartScreen Verification -->
+        <section class="download-subsection" aria-labelledby="checksum-heading">
+          <h2 id="checksum-heading" class="download-subsection-title" data-i18n="dl.checksum.title">
+            SHA-256 Checksums &amp; Verification
+          </h2>
+
+          <div class="table-wrap">
+            <table class="data-table hash-table">
+              <thead>
+                <tr>
+                  <th data-i18n="dl.checksum.file">File</th>
+                  <th data-i18n="dl.checksum.size">Size</th>
+                  <th data-i18n="dl.checksum.hash">SHA-256</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Bicasa_0.3.2_x64-setup.exe</strong></td>
+                  <td class="tabular">19.1 MB</td>
+                  <td><code class="hash-code">3D0FE6A4547FC9B4B00C20825A6E4A1E4C48C8C80F30E34C28CD0D6FA0863648</code></td>
+                </tr>
+                <tr>
+                  <td><strong>Bicasa_0.3.2_x64_zh-TW.msi</strong></td>
+                  <td class="tabular">24.1 MB</td>
+                  <td><code class="hash-code">A653BABC1B99705399DF41A9588B4FB3F24EB59E11353235E097E5EF753430AA</code></td>
+                </tr>
+                <tr>
+                  <td><strong>Bicasa_0.3.2_x64_en-US.msi</strong></td>
+                  <td class="tabular">24.1 MB</td>
+                  <td><code class="hash-code">4C051F42B25BAC8818CE287D545F839A59B0868193187264E97CE4365B0436F5</code></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout-warn download-note-top" role="note">
+            <div class="callout-header">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 9v4M12 17h.01" />
+                <path d="M10.3 3.9 2.2 18a2 2 0 0 0 1.7 3h16.2a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z" />
+              </svg>
+              <h3 class="callout-title" data-i18n="smart.title">
+                Windows Defender SmartScreen Notice (Unsigned v0.3.2 Installers)
+              </h3>
+            </div>
+            <p class="callout-body" data-i18n="smart.body">
+              The direct v0.3.2 installers (.msi / setup.exe) do not yet carry a commercial Code Signing Certificate, so Windows may display an “Unknown publisher” warning on first launch. Please verify the SHA-256 checksum against the GitHub Releases notes before running:
+            </p>
+            <div class="code-block">
+              <div class="code-bar">
+                <span data-i18n="smart.codeLabel">PowerShell SHA-256 Verification</span>
+                <button type="button" class="copy-btn" data-copy-target="sha256-cmd" data-i18n="smart.copy">Copy</button>
+              </div>
+              <pre><code id="sha256-cmd">Get-FileHash -Algorithm SHA256 .\Bicasa_0.3.2_x64-setup.exe
+Get-FileHash -Algorithm SHA256 .\Bicasa_0.3.2_x64_zh-TW.msi
+Get-FileHash -Algorithm SHA256 .\Bicasa_0.3.2_x64_en-US.msi</code></pre>
+            </div>
+            <p class="callout-foot" data-i18n="smart.foot">
+              After confirming the hash matches, click “More info → Run anyway” to proceed. An officially Microsoft-signed version will follow once Bicasa launches on the Microsoft Store.
+            </p>
+          </div>
+        </section>
+
+        <!-- System Requirements & Optional Decoders -->
+        <section class="download-subsection" aria-labelledby="req-heading">
+          <h2 id="req-heading" class="download-subsection-title" data-i18n="dl.reqTitle">
+            System Requirements &amp; Optional Decoders
+          </h2>
+          <div class="download-grid" style="margin-bottom: 0">
+            <div class="info-card">
+              <h3 class="info-card-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="14" rx="2" />
+                  <path d="M8 21h8M12 18v3" />
+                </svg>
+                <span data-i18n="req.title">System Requirements</span>
+              </h3>
+              <ul class="spec-list">
+                <li>
+                  <span class="spec-label" data-i18n="req.osLabel">Operating System</span>
+                  <span class="spec-value" data-i18n="req.osValue">Windows 10 / Windows 11 (64-bit, x64)</span>
+                </li>
+                <li>
+                  <span class="spec-label" data-i18n="req.wvLabel">WebView2 Runtime</span>
+                  <span class="spec-value" data-i18n="req.wvValue">Microsoft Edge WebView2 Runtime (installed automatically by the setup wizard if missing).</span>
+                </li>
+                <li>
+                  <span class="spec-label" data-i18n="req.rtLabel">Runtime Libraries</span>
+                  <span class="spec-value" data-i18n="req.rtValue">VC++ Runtime DLLs and DirectML.dll are bundled app-locally so clean systems launch directly.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="info-card">
+              <h3 class="info-card-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8" />
+                </svg>
+                <span data-i18n="dec.title">Optional External Decoders</span>
+              </h3>
+              <p class="info-note" data-i18n="dec.note">
+                Not bundled to keep the installer lean. Native support covers JPG, PNG, WebP, GIF, BMP, TIFF, MP4, WebM, and embedded RAW previews. Install these tools yourself if needed:
+              </p>
+              <div class="decoder-chips">
+                <div class="decoder-row">
+                  <span class="decoder-name">FFmpeg</span>
+                  <span class="decoder-formats" data-i18n="dec.ffmpegFormats">AVI, WMV, MKV, MOV, MTS, 3GP thumbnails &amp; playback</span>
+                </div>
+                <div class="decoder-row">
+                  <span class="decoder-name">libheif / ImageMagick</span>
+                  <span class="decoder-formats" data-i18n="dec.heifFormats">HEIC / HEIF image decoding &amp; previews</span>
+                </div>
+                <div class="decoder-row">
+                  <span class="decoder-name">dcraw / RawTherapee CLI</span>
+                  <span class="decoder-formats" data-i18n="dec.rawFormats">Fallback decoding for RAW files without embedded preview</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <div class="footer-brand-row">
+            <img class="footer-brand-icon" src="../assets/icon-256.png" alt="" width="22" height="22" />
+            <p class="footer-copy" data-i18n="footer.copy">© 2026 brandicast. All rights reserved.</p>
+          </div>
+          <p class="footer-note" data-i18n="footer.note">Freeware for personal, non-commercial use. Zero telemetry.</p>
+        </div>
+        <div class="footer-links">
+          <a href="./" data-i18n="footer.download">Download</a>
+          <a href="../privacy/" data-i18n="footer.privacy">Privacy Policy</a>
+          <a href="../license/" data-i18n="footer.license">License &amp; Notices</a>
+          <a href="https://github.com/brandicast/bicasa" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">GitHub</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

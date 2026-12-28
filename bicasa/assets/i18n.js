@@ -8,7 +8,9 @@
   "use strict";
 
   var STORAGE_KEY = "bicasa-lang";
+  var STORAGE_THEME_KEY = "bicasa-theme";
   var SUPPORTED = ["en", "zh-TW"];
+  var THEMES = ["warm-slate", "daylight"];
 
   var COPY = {
     en: {
@@ -22,12 +24,16 @@
       "meta.title.license": "License & Third-Party Notices — Bicasa",
       "meta.desc.license":
         "Bicasa Freeware End User License Agreement (EULA), optional InsightFace model notice, and third-party open-source component acknowledgments.",
+      "meta.title.download": "Download Bicasa for Windows (v0.3.2)",
+      "meta.desc.download":
+        "Choose your preferred Bicasa v0.3.2 Windows installer (NSIS setup wizard or Traditional Chinese / English MSI) with direct GitHub Releases downloads and SHA-256 checksums.",
 
       /* Navigation & Common Chrome */
       "common.skip": "Skip to content",
       "aria.home": "Bicasa home",
       "aria.nav": "Primary navigation",
       "aria.langSwitch": "Language switcher",
+      "aria.themeToggle": "Switch between warm-slate dark and daylight light theme",
       "aria.menuOpen": "Toggle navigation menu",
       "nav.features": "Features",
       "nav.download": "Download",
@@ -37,6 +43,7 @@
       "footer.note": "Freeware for personal, non-commercial use. Zero telemetry.",
       "footer.privacy": "Privacy Policy",
       "footer.license": "License & Notices",
+      "footer.download": "Download",
       "footer.github": "GitHub",
       "doc.backHome": "Back to Bicasa Home",
 
@@ -134,8 +141,51 @@
       "smart.copied": "Copied",
       "smart.foot":
         "After confirming the hash matches, click “More info → Run anyway” to proceed. An officially Microsoft-signed version will follow once Bicasa launches on the Microsoft Store.",
-      "download.ctaPrimary": "Open GitHub Releases (v0.3.2)",
+      "download.ctaPrimary": "Choose Installer & Download (v0.3.2)",
+      "download.ctaAllReleases": "View GitHub Releases",
       "download.ctaPrivacy": "Read Privacy Policy",
+
+      /* Download Selection Page */
+      "dl.title": "Download Bicasa",
+      "dl.lead":
+        "Choose the Windows installer package that fits your preference. Every download is served directly from the public GitHub Releases page.",
+      "dl.metaVerLabel": "Version:",
+      "dl.metaVer": "v0.3.2",
+      "dl.metaPlatformLabel": "Platform:",
+      "dl.metaPlatform": "Windows 10 / 11 (64-bit x64)",
+      "dl.metaLicenseLabel": "License:",
+      "dl.metaLicense": "Freeware · Personal Use",
+
+      "dl.opt1.type": "NSIS Installer",
+      "dl.opt1.badge": "Recommended",
+      "dl.opt1.title": "Standard Setup Wizard",
+      "dl.opt1.desc":
+        "Best choice for most users. Built-in zh-TW / English selector and an optional uninstaller checkbox to remove default app data (never deletes your photo library or custom cache folder).",
+      "dl.opt1.size": "Size: 19.1 MB · 64-bit x64",
+      "dl.opt1.btn": "Download setup.exe",
+
+      "dl.opt2.type": "WiX Windows Installer",
+      "dl.opt2.title": "MSI Package (繁體中文)",
+      "dl.opt2.desc":
+        "Native WiX Windows Installer (.msi) with a Traditional Chinese setup interface. Convenient for standard MSI deployment.",
+      "dl.opt2.size": "Size: 24.1 MB · 64-bit x64",
+      "dl.opt2.btn": "Download zh-TW.msi",
+
+      "dl.opt3.type": "WiX Windows Installer",
+      "dl.opt3.title": "MSI Package (English)",
+      "dl.opt3.desc":
+        "Native WiX Windows Installer (.msi) with an English setup interface. Convenient for standard MSI deployment.",
+      "dl.opt3.size": "Size: 24.1 MB · 64-bit x64",
+      "dl.opt3.btn": "Download en-US.msi",
+
+      "dl.storeNote": "Officially signed version with OS auto-updates",
+      "dl.allVersions": "View all versions & release notes on GitHub",
+
+      "dl.checksum.title": "SHA-256 Checksums & Verification",
+      "dl.checksum.file": "File",
+      "dl.checksum.size": "Size",
+      "dl.checksum.hash": "SHA-256",
+      "dl.reqTitle": "System Requirements & Optional Decoders",
 
       /* Privacy Policy Page */
       "privacy.title": "Privacy Policy",
@@ -200,9 +250,9 @@
       "privacy.s6.li1":
         "Clear thumbnail caches, reset all face data and avatars, or delete downloaded AI models at any time inside Bicasa settings.",
       "privacy.s6.li2Prefix":
-        "To remove all local data permanently, uninstall Bicasa through Windows Settings and delete ",
+        "When uninstalling with the NSIS setup.exe uninstaller, you may optionally check the box to clear default app data under ",
       "privacy.s6.li2Suffix":
-        " along with any custom local storage directory you configured.",
+        " (it never deletes your photo libraries or custom cache folders). For MSI installs or relocated storage directories, delete those folders manually after uninstalling.",
 
       "privacy.s7.title": "7. Policy Updates & Contact",
       "privacy.s7.p1":
@@ -288,12 +338,16 @@
       "meta.title.license": "授權條款與第三方聲明 — Bicasa",
       "meta.desc.license":
         "Bicasa 免費專有軟體授權條款（Freeware EULA）、選用 InsightFace 模型聲明與主要第三方開源元件致謝。",
+      "meta.title.download": "下載 Bicasa Windows 版（v0.3.2）",
+      "meta.desc.download":
+        "選擇適合你的 Bicasa v0.3.2 Windows 安裝檔（NSIS 安裝精靈或繁體中文／英文 MSI），由 GitHub Releases 直連下載並附 SHA-256 校驗碼。",
 
       /* Navigation & Common Chrome */
       "common.skip": "跳至主要內容",
       "aria.home": "返回 Bicasa 首頁",
       "aria.nav": "主要導覽",
       "aria.langSwitch": "語言切換",
+      "aria.themeToggle": "切換暖灰深色與日光淺色佈景",
       "aria.menuOpen": "展開或收合導覽選單",
       "nav.features": "功能亮點",
       "nav.download": "下載安裝",
@@ -303,6 +357,7 @@
       "footer.note": "免費供個人非商業使用 · 純本機零遙測。",
       "footer.privacy": "隱私權政策",
       "footer.license": "授權與第三方聲明",
+      "footer.download": "下載安裝",
       "footer.github": "GitHub",
       "doc.backHome": "返回 Bicasa 首頁",
 
@@ -399,8 +454,51 @@
       "smart.copied": "已複製",
       "smart.foot":
         "確認校驗碼完全相符後，點擊提示視窗中的「其他資訊 → 仍要執行」即可繼續安裝。未來正式上架 Microsoft Store 後，將提供微軟官方數位簽章版本。",
-      "download.ctaPrimary": "前往 GitHub Releases（v0.3.2）",
+      "download.ctaPrimary": "選擇安裝檔並下載（v0.3.2）",
+      "download.ctaAllReleases": "查看 GitHub Releases",
       "download.ctaPrivacy": "檢視隱私權政策",
+
+      /* Download Selection Page */
+      "dl.title": "下載 Bicasa",
+      "dl.lead":
+        "請選擇適合你的 Windows 安裝檔版本。所有檔案皆直接由公開的 GitHub Releases 提供下載。",
+      "dl.metaVerLabel": "目前版本：",
+      "dl.metaVer": "v0.3.2",
+      "dl.metaPlatformLabel": "支援平台：",
+      "dl.metaPlatform": "Windows 10 / 11（64-bit x64）",
+      "dl.metaLicenseLabel": "授權類型：",
+      "dl.metaLicense": "免費個人非商業使用",
+
+      "dl.opt1.type": "NSIS 安裝精靈",
+      "dl.opt1.badge": "推薦",
+      "dl.opt1.title": "標準安裝精靈",
+      "dl.opt1.desc":
+        "適合大多數使用者。內建繁中／英文選擇器，解除安裝時可勾選一併清除預設 App 資料（絕不會刪除相片圖庫或自訂快取資料夾）。",
+      "dl.opt1.size": "檔案大小：19.1 MB · 64-bit x64",
+      "dl.opt1.btn": "下載 setup.exe",
+
+      "dl.opt2.type": "WiX Windows Installer",
+      "dl.opt2.title": "MSI 安裝檔（繁體中文）",
+      "dl.opt2.desc":
+        "原生 WiX Windows Installer（.msi）套件，採繁體中文安裝介面，適合習慣使用標準 MSI 部署的使用者。",
+      "dl.opt2.size": "檔案大小：24.1 MB · 64-bit x64",
+      "dl.opt2.btn": "下載 zh-TW.msi",
+
+      "dl.opt3.type": "WiX Windows Installer",
+      "dl.opt3.title": "MSI 安裝檔（English）",
+      "dl.opt3.desc":
+        "原生 WiX Windows Installer（.msi）套件，採英文安裝介面，適合習慣使用標準 MSI 部署的使用者。",
+      "dl.opt3.size": "檔案大小：24.1 MB · 64-bit x64",
+      "dl.opt3.btn": "下載 en-US.msi",
+
+      "dl.storeNote": "微軟官方簽章版本，支援系統自動更新",
+      "dl.allVersions": "前往 GitHub 查看所有歷史版本與更新紀錄",
+
+      "dl.checksum.title": "SHA-256 校驗碼與驗證",
+      "dl.checksum.file": "檔案名稱",
+      "dl.checksum.size": "大小",
+      "dl.checksum.hash": "SHA-256",
+      "dl.reqTitle": "系統需求與選用解碼器",
 
       /* Privacy Policy Page */
       "privacy.title": "隱私權政策",
@@ -464,8 +562,9 @@
       "privacy.s6.li1":
         "您隨時可於 App 設定中一鍵清除縮圖快取、重置所有人臉資料與頭像，或移除已下載之 AI 模型。",
       "privacy.s6.li2Prefix":
-        "如需徹底移除所有本機資料，請透過 Windows 設定解除安裝 Bicasa，並刪除 ",
-      "privacy.s6.li2Suffix": " 以及您自訂的其他本機儲存目錄。",
+        "若使用 NSIS setup.exe 解除安裝，可自行勾選一併清除預設 App 資料 ",
+      "privacy.s6.li2Suffix":
+        "（絕不會刪除您的相片圖庫或自訂快取資料夾）；若使用 MSI 安裝或已自訂儲存位置，請於解除安裝後手動刪除該資料夾。",
 
       "privacy.s7.title": "7. 隱私權政策更新與聯絡方式",
       "privacy.s7.p1":
@@ -731,9 +830,58 @@
     }
   }
 
+  function detectInitialTheme() {
+    var params = new URLSearchParams(window.location.search);
+    var q = params.get("theme");
+    if (q && THEMES.indexOf(q) !== -1) return q;
+    try {
+      var saved = window.localStorage.getItem(STORAGE_THEME_KEY);
+      if (saved && THEMES.indexOf(saved) !== -1) return saved;
+    } catch (_) {
+      /* Ignore storage access errors */
+    }
+    return "warm-slate";
+  }
+
+  var currentTheme = detectInitialTheme();
+
+  function applyTheme(theme) {
+    currentTheme = theme;
+    if (theme === "daylight") {
+      document.documentElement.setAttribute("data-theme", "daylight");
+    } else {
+      document.documentElement.removeAttribute("data-theme");
+    }
+    var metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) {
+      metaTheme.setAttribute("content", theme === "daylight" ? "#eae8e2" : "#161514");
+    }
+    var toggles = document.querySelectorAll("[data-theme-toggle]");
+    for (var i = 0; i < toggles.length; i++) {
+      toggles[i].setAttribute("aria-pressed", theme === "daylight" ? "true" : "false");
+    }
+  }
+
+  function setupThemeToggle() {
+    var toggles = document.querySelectorAll("[data-theme-toggle]");
+    for (var i = 0; i < toggles.length; i++) {
+      toggles[i].addEventListener("click", function () {
+        var next = currentTheme === "daylight" ? "warm-slate" : "daylight";
+        try {
+          window.localStorage.setItem(STORAGE_THEME_KEY, next);
+        } catch (_) {
+          /* Ignore storage access errors */
+        }
+        applyTheme(next);
+      });
+    }
+  }
+
   function init() {
+    applyTheme(currentTheme);
     applyLanguage(currentLang);
     setupLangButtons();
+    setupThemeToggle();
     setupMobileMenu();
     setupCopyButtons();
   }

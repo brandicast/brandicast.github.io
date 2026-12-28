@@ -1,44 +1,55 @@
 /* ==========================================================================
-   Bicasa Official Site — Darkroom Design System
+   Bicasa Official Site — Warm-Slate & Daylight Design System
+   Aligned with Bicasa v0.3.2 default theme (warm-slate) and daylight mode
    Zero external dependencies · Strictly relative assets · WCAG AA compliant
    ========================================================================== */
 
 :root {
-  /* 60% Primary Darkroom Canvas */
-  --bg-canvas: #111113;
-  --bg-canvas-elevated: #141417;
+  /* 60% Primary Canvas — warm-slate (default) */
+  --bg-canvas: #161514;
+  --bg-canvas-elevated: #1a1917;
 
   /* 30% Structural Surfaces & Cards */
-  --bg-sidebar: #18181b;
-  --bg-toolbar: rgba(24, 24, 27, 0.84);
-  --bg-surface: #1f1f24;
-  --bg-surface-hover: #27272e;
-  --bg-code: #141417;
+  --bg-sidebar: #1e1c1a;
+  --bg-toolbar: rgba(30, 28, 26, 0.86);
+  --bg-mobile-nav: rgba(24, 22, 20, 0.98);
+  --bg-surface: #292623;
+  --bg-surface-hover: #332f2b;
+  --bg-card-hover: #24211f;
+  --bg-code: #121110;
+  --bg-hover-soft: rgba(245, 242, 236, 0.05);
+  --bg-ambient: rgba(217, 119, 6, 0.08);
+  --bg-rec-tint: rgba(217, 119, 6, 0.07);
+  --shadow-window: 0 28px 70px rgba(0, 0, 0, 0.52);
 
   /* Hairline Borders (no heavy shadows) */
-  --border-subtle: rgba(255, 255, 255, 0.08);
-  --border-strong: rgba(255, 255, 255, 0.16);
-  --border-hover: rgba(255, 255, 255, 0.22);
+  --border-subtle: rgba(245, 242, 236, 0.09);
+  --border-strong: rgba(245, 242, 236, 0.16);
+  --border-hover: rgba(245, 242, 236, 0.24);
 
-  /* Text Hierarchy (WCAG AA >= 4.5:1 on dark surfaces) */
-  --text-primary: #f4f4f5;
-  --text-secondary: #b4b4bc;
-  --text-muted: #8e8e98;
+  /* Text Hierarchy (WCAG AA >= 4.5:1 on warm-slate surfaces) */
+  --text-primary: #f5f2ec;
+  --text-secondary: #bcb6ac;
+  --text-muted: #9a9389;
+  --text-on-accent: #161514;
+  --text-code: #ece8e0;
 
-  /* 10% Restrained Blue Accent (aligned with Bicasa iris icon & DESIGN.md) */
-  --accent: #3b82f6;
-  --accent-cta: #2563eb;
-  --accent-cta-hover: #1d4ed8;
-  --accent-text: #60a5fa;
-  --accent-soft: rgba(59, 130, 246, 0.14);
-  --accent-border: rgba(59, 130, 246, 0.34);
+  /* 10% Restrained Amber Accent (warm-slate) */
+  --accent: #d97706;
+  --accent-cta: #d97706;
+  --accent-cta-hover: #f59e0b;
+  --accent-text: #fbbf24;
+  --accent-text-hover: #fcd34d;
+  --accent-soft: rgba(217, 119, 6, 0.15);
+  --accent-border: rgba(251, 191, 36, 0.34);
+  --accent-border-hover: rgba(251, 191, 36, 0.52);
 
   /* Semantic Status Colors */
   --status-ok: #34d399;
   --status-ok-soft: rgba(52, 211, 153, 0.12);
   --status-ok-border: rgba(52, 211, 153, 0.28);
-  --status-warn-bg: rgba(245, 158, 11, 0.07);
-  --status-warn-border: rgba(245, 158, 11, 0.28);
+  --status-warn-bg: rgba(217, 119, 6, 0.08);
+  --status-warn-border: rgba(245, 158, 11, 0.30);
   --status-warn-text: #fbbf24;
 
   /* Typography */
@@ -59,6 +70,51 @@
   --header-height: 64px;
   --container-max: 1160px;
   --doc-max: 840px;
+}
+
+/* Daylight (Light Theme) aligned with Bicasa v0.3.2 daylight palette */
+html[data-theme="daylight"] {
+  color-scheme: light;
+
+  --bg-canvas: #eae8e2;
+  --bg-canvas-elevated: #f2f0eb;
+  --bg-sidebar: #dfdcd4;
+  --bg-toolbar: rgba(234, 232, 226, 0.88);
+  --bg-mobile-nav: rgba(234, 232, 226, 0.98);
+  --bg-surface: #f4f2ed;
+  --bg-surface-hover: #d5d1c7;
+  --bg-card-hover: #e5e2da;
+  --bg-code: #23211e;
+  --bg-hover-soft: rgba(22, 21, 20, 0.06);
+  --bg-ambient: rgba(30, 78, 121, 0.07);
+  --bg-rec-tint: rgba(30, 78, 121, 0.06);
+  --shadow-window: 0 24px 60px rgba(22, 21, 20, 0.16);
+
+  --border-subtle: rgba(22, 21, 20, 0.10);
+  --border-strong: rgba(22, 21, 20, 0.18);
+  --border-hover: rgba(22, 21, 20, 0.28);
+
+  --text-primary: #1a1917;
+  --text-secondary: #4a4640;
+  --text-muted: #5d5851;
+  --text-on-accent: #f5f2ec;
+  --text-code: #f5f2ec;
+
+  --accent: #1e4e79;
+  --accent-cta: #1e4e79;
+  --accent-cta-hover: #163b5c;
+  --accent-text: #1e4e79;
+  --accent-text-hover: #163b5c;
+  --accent-soft: rgba(30, 78, 121, 0.10);
+  --accent-border: rgba(30, 78, 121, 0.30);
+  --accent-border-hover: rgba(30, 78, 121, 0.48);
+
+  --status-ok: #059669;
+  --status-ok-soft: rgba(5, 150, 105, 0.10);
+  --status-ok-border: rgba(5, 150, 105, 0.28);
+  --status-warn-bg: rgba(180, 83, 9, 0.07);
+  --status-warn-border: rgba(180, 83, 9, 0.28);
+  --status-warn-text: #b45309;
 }
 
 /* Reset & Base
@@ -85,7 +141,7 @@ body {
   background-color: var(--bg-canvas);
   background-image: radial-gradient(
     ellipse 80% 50% at 50% -10%,
-    rgba(59, 130, 246, 0.09),
+    var(--bg-ambient),
     transparent 68%
   );
   background-repeat: no-repeat;
@@ -107,7 +163,7 @@ a {
 }
 
 a:hover {
-  color: #93c5fd;
+  color: var(--accent-text-hover);
 }
 
 a:focus-visible,
@@ -145,7 +201,7 @@ pre {
   z-index: 200;
   padding: 10px 16px;
   background: var(--accent-cta);
-  color: var(--text-primary);
+  color: var(--text-on-accent);
   font-size: 14px;
   font-weight: 600;
   border-radius: 0 0 var(--radius-sm) 0;
@@ -201,7 +257,45 @@ pre {
 .brand img {
   width: 30px;
   height: 30px;
-  border-radius: 8px;
+  background: transparent;
+}
+
+.hero-brand-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 18px;
+  background: transparent;
+}
+
+.doc-title-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.doc-title-row .doc-title {
+  margin: 0;
+}
+
+.doc-header-icon {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  background: transparent;
+}
+
+.footer-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.footer-brand-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  background: transparent;
 }
 
 .brand-version {
@@ -232,7 +326,7 @@ pre {
 
 .nav-link:hover {
   color: var(--text-primary);
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--bg-hover-soft);
 }
 
 .nav-link[aria-current="page"] {
@@ -284,6 +378,46 @@ pre {
   box-shadow: inset 0 0 0 1px var(--border-strong);
 }
 
+/* Compact Theme Toggle */
+.theme-toggle {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: color 140ms ease-out, background-color 140ms ease-out, border-color 140ms ease-out;
+}
+
+.theme-toggle:hover {
+  color: var(--text-primary);
+  background: var(--bg-surface-hover);
+  border-color: var(--border-strong);
+}
+
+.theme-toggle svg {
+  width: 16px;
+  height: 16px;
+}
+
+.theme-toggle .icon-moon {
+  display: none;
+}
+
+html[data-theme="daylight"] .theme-toggle .icon-sun {
+  display: none;
+}
+
+html[data-theme="daylight"] .theme-toggle .icon-moon {
+  display: block;
+}
+
 /* Mobile Menu Toggle */
 .menu-toggle {
   display: none;
@@ -316,7 +450,7 @@ pre {
   top: 100%;
   left: 0;
   right: 0;
-  background: rgba(20, 20, 23, 0.98);
+  background: var(--bg-mobile-nav);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border-subtle);
@@ -412,18 +546,18 @@ pre {
   padding: 11px 22px;
   border-radius: var(--radius-sm);
   background: var(--accent-cta);
-  color: var(--text-primary);
+  color: var(--text-on-accent);
   font-size: 15px;
   font-weight: 600;
   letter-spacing: -0.005em;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid transparent;
   transition: background-color 140ms ease-out, transform 140ms ease-out;
   white-space: nowrap;
 }
 
 .btn-primary:hover {
   background: var(--accent-cta-hover);
-  color: var(--text-primary);
+  color: var(--text-on-accent);
 }
 
 .btn-primary:active {
@@ -474,9 +608,9 @@ pre {
 .window-frame {
   border-radius: var(--radius-lg);
   border: 1px solid var(--border-strong);
-  background: var(--bg-canvas);
+  background: #161514;
   overflow: hidden;
-  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+  box-shadow: var(--shadow-window);
 }
 
 /* Real screenshot replacement styling (used when user swaps in screenshot-main.png) */
@@ -486,7 +620,24 @@ pre {
   display: block;
 }
 
+/* Keep embedded app mockup anchored to Bicasa's warm-slate darkroom tokens */
 .mock-app {
+  --bg-canvas: #161514;
+  --bg-sidebar: #1e1c1a;
+  --bg-surface: #292623;
+  --border-subtle: rgba(245, 242, 236, 0.08);
+  --border-strong: rgba(245, 242, 236, 0.16);
+  --text-primary: #f5f2ec;
+  --text-secondary: #bcb6ac;
+  --text-muted: #9a9389;
+  --accent: #d97706;
+  --accent-text: #fbbf24;
+  --accent-soft: rgba(217, 119, 6, 0.16);
+  --accent-border: rgba(251, 191, 36, 0.36);
+  --status-ok: #34d399;
+  --status-ok-soft: rgba(52, 211, 153, 0.12);
+  --status-ok-border: rgba(52, 211, 153, 0.28);
+
   display: grid;
   grid-template-columns: 204px minmax(0, 1fr) 232px;
   grid-template-rows: 42px 1fr;
@@ -503,7 +654,7 @@ pre {
   justify-content: space-between;
   gap: 12px;
   padding: 0 14px;
-  background: rgba(24, 24, 27, 0.92);
+  background: rgba(30, 28, 26, 0.94);
   border-bottom: 1px solid var(--border-subtle);
   font-size: 12px;
   color: var(--text-secondary);
@@ -864,7 +1015,7 @@ pre {
   top: 5px;
   font-size: 9px;
   color: var(--accent-text);
-  border: 1px solid rgba(96, 165, 250, 0.35);
+  border: 1px solid var(--accent-border);
 }
 
 .mock-status {
@@ -1052,7 +1203,7 @@ pre {
 
 .feature-card:hover {
   border-color: var(--border-hover);
-  background: #1b1b1f;
+  background: var(--bg-card-hover);
 }
 
 .feature-icon {
@@ -1241,17 +1392,17 @@ pre {
   align-items: center;
   justify-content: space-between;
   padding: 8px 12px;
-  border-bottom: 1px solid var(--border-subtle);
-  background: rgba(255, 255, 255, 0.02);
+  border-bottom: 1px solid rgba(245, 242, 236, 0.1);
+  background: rgba(255, 255, 255, 0.03);
   font-size: 12px;
-  color: var(--text-muted);
+  color: #bcb6ac;
 }
 
 .copy-btn {
   appearance: none;
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-surface);
-  color: var(--text-primary);
+  border: 1px solid rgba(245, 242, 236, 0.16);
+  background: #2e2b27;
+  color: #f5f2ec;
   font-family: var(--font-sans);
   font-size: 12px;
   font-weight: 500;
@@ -1262,8 +1413,8 @@ pre {
 }
 
 .copy-btn:hover {
-  background: var(--bg-surface-hover);
-  border-color: var(--border-strong);
+  background: #3a3631;
+  border-color: rgba(245, 242, 236, 0.28);
 }
 
 .code-block pre {
@@ -1271,7 +1422,7 @@ pre {
   padding: 14px 16px;
   font-size: 13px;
   line-height: 1.6;
-  color: #e4e4e7;
+  color: var(--text-code);
   overflow-x: auto;
 }
 
@@ -1527,6 +1678,242 @@ pre {
   margin-bottom: 10px;
 }
 
+/* Download Selection Page
+   ========================================================================== */
+.download-page-container {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.installer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.installer-card {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 22px;
+  border-radius: var(--radius-md);
+  background: var(--bg-sidebar);
+  border: 1px solid var(--border-subtle);
+  transition: border-color 160ms ease-out, background-color 160ms ease-out;
+}
+
+.installer-card:hover {
+  border-color: var(--border-hover);
+  background: var(--bg-card-hover);
+}
+
+.installer-card.is-recommended {
+  border-color: var(--accent-border);
+  background: linear-gradient(
+    180deg,
+    var(--bg-rec-tint) 0%,
+    var(--bg-sidebar) 46%
+  );
+}
+
+.installer-card.is-recommended:hover {
+  border-color: var(--accent-border-hover);
+}
+
+.installer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  min-height: 24px;
+}
+
+.installer-type {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.recommended-pill {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--accent-text);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-pill);
+  padding: 4px 9px;
+  white-space: nowrap;
+}
+
+.installer-title {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+  color: var(--text-primary);
+}
+
+.installer-desc {
+  margin: 0 0 18px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  flex: 1;
+}
+
+.installer-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 0;
+  margin-bottom: 16px;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 12.5px;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.installer-filename {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--text-primary);
+  word-break: break-all;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 11px 20px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 14.5px;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  border: 1px solid var(--border-strong);
+  transition: background-color 140ms ease-out, border-color 140ms ease-out, transform 140ms ease-out;
+  white-space: nowrap;
+}
+
+.btn-secondary:hover {
+  background: var(--bg-surface-hover);
+  border-color: var(--border-hover);
+  color: var(--text-primary);
+}
+
+.btn-secondary:active {
+  transform: translateY(1px);
+}
+
+.btn-secondary svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+.installer-card .btn-primary,
+.installer-card .btn-secondary {
+  width: 100%;
+}
+
+.alt-channels {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 16px 20px;
+  margin-bottom: 42px;
+  border-radius: var(--radius-md);
+  background: var(--bg-sidebar);
+  border: 1px solid var(--border-subtle);
+}
+
+.alt-channels-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.alt-store-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.alt-store-pill svg {
+  width: 15px;
+  height: 15px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.alt-store-note {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.alt-history-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--accent-text);
+  white-space: nowrap;
+}
+
+.alt-history-link svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.download-subsection {
+  margin-bottom: 42px;
+}
+
+.download-subsection:last-child {
+  margin-bottom: 0;
+}
+
+.download-subsection-title {
+  margin: 0 0 14px;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--text-primary);
+}
+
+.hash-table {
+  min-width: 680px;
+}
+
+.hash-code {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--text-primary);
+  word-break: break-all;
+}
+
+.download-note-top {
+  margin-top: 16px;
+}
+
 /* Footer
    ========================================================================== */
 .site-footer {
@@ -1594,6 +1981,17 @@ pre {
   }
 }
 
+@media (max-width: 900px) {
+  .installer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .alt-channels {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
 @media (max-width: 768px) {
   .nav-desktop {
     display: none;
@@ -1631,7 +2029,8 @@ pre {
 
 @media (max-width: 640px) {
   .container,
-  .doc-container {
+  .doc-container,
+  .download-page-container {
     padding: 0 16px;
   }
 
@@ -1694,6 +2093,43 @@ pre {
   .code-block pre {
     font-size: 11.5px;
     padding: 12px;
+  }
+
+  /* Stack SHA-256 table rows on narrow mobile so full hashes stay visible */
+  .hash-table {
+    min-width: 0;
+  }
+
+  .hash-table thead {
+    display: none;
+  }
+
+  .hash-table,
+  .hash-table tbody,
+  .hash-table tr,
+  .hash-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .hash-table tr {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .hash-table tr:last-child {
+    border-bottom: 0;
+  }
+
+  .hash-table td {
+    padding: 2px 0;
+    border-bottom: 0;
+  }
+
+  .hash-table td:nth-child(2) {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-bottom: 4px;
   }
 }
 
