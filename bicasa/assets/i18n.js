@@ -24,9 +24,9 @@
       "meta.title.license": "License & Third-Party Notices — Bicasa",
       "meta.desc.license":
         "Bicasa Freeware End User License Agreement (EULA), optional InsightFace model notice, and third-party open-source component acknowledgments.",
-      "meta.title.download": "Download Bicasa for Windows (v0.3.3)",
+      "meta.title.download": "Download Bicasa for Windows (v0.3.4)",
       "meta.desc.download":
-        "Choose your preferred Bicasa v0.3.3 Windows installer (NSIS setup wizard or Traditional Chinese / English MSI) with direct GitHub Releases downloads and SHA-256 checksums.",
+        "Choose your preferred Bicasa v0.3.4 Windows installer (NSIS setup wizard or Traditional Chinese / English MSI) with direct GitHub Releases downloads and SHA-256 checksums.",
 
       /* Navigation & Common Chrome */
       "common.skip": "Skip to content",
@@ -52,7 +52,7 @@
       "hero.title": "A modern darkroom for your local & NAS photo library.",
       "hero.subtitle":
         "Inspired by classic Picasa, Bicasa delivers instant browsing across thousands of folders, optional offline AI face recognition, and non-destructive editing — keeping every photo strictly on your own drives.",
-      "hero.ctaDownload": "Download for Windows (v0.3.3)",
+      "hero.ctaDownload": "Download for Windows (v0.3.4)",
       "hero.ctaStore": "Microsoft Store (Coming Soon)",
       "hero.meta": "Provides .msi and setup.exe (64-bit x64) · No account required",
 
@@ -110,6 +110,26 @@
       "feat6.desc":
         "Built-in Traditional Chinese and English with automatic system language detection, plus easy import for custom JSON language packs.",
 
+      /* Release Highlights — v0.3.4 */
+      "whatsNew.badge": "v0.3.4",
+      "whatsNew.title": "What’s New in v0.3.4",
+      "whatsNew.link": "Full release notes",
+      "whatsNew.item1.title": "Stable 8-Column Thumbnail Grid",
+      "whatsNew.item1.desc":
+        "Locked layout metrics keep 8-column browsing steady and jitter-free while scrolling large folders.",
+      "whatsNew.item2.title": "Offline Library Detection & Safe Relocation",
+      "whatsNew.item2.desc":
+        "Detects disconnected drives or NAS shares and safely relocates root folders or subfolders without losing metadata.",
+      "whatsNew.item3.title": "Batch Face Reassignment in People View",
+      "whatsNew.item3.desc":
+        "Multi-select faces inside a single person album and move them out together into a new unnamed person.",
+      "whatsNew.item4.title": "One-Click Database Backup (VACUUM INTO)",
+      "whatsNew.item4.desc":
+        "Create clean, consistent SQLite backups safely in one click without stopping your workflow.",
+      "whatsNew.item5.title": "Faster Navigation & Explorer Integration",
+      "whatsNew.item5.desc":
+        "Jump straight into search with Ctrl+K and right-click any folder in the tree to open it in File Explorer.",
+
       /* Home — Download & System Requirements */
       "download.kicker": "Download & Requirements",
       "download.title": "Simple setup on Windows 10 and 11.",
@@ -133,15 +153,15 @@
       "dec.heifFormats": "HEIC / HEIF image decoding & previews",
       "dec.rawFormats": "Fallback decoding for RAW files without embedded preview",
 
-      "smart.title": "Windows Defender SmartScreen Notice (Unsigned v0.3.3 Installers)",
+      "smart.title": "Windows Defender SmartScreen Notice (Unsigned v0.3.4 Installers)",
       "smart.body":
-        "The direct v0.3.3 installers (.msi / setup.exe) do not yet carry a commercial Code Signing Certificate, so Windows may display an “Unknown publisher” warning on first launch. Please verify the SHA-256 checksum against the GitHub Releases notes before running:",
+        "The direct v0.3.4 installers (.msi / setup.exe) do not yet carry a commercial Code Signing Certificate, so Windows may display an “Unknown publisher” warning on first launch. Please verify the SHA-256 checksum against the GitHub Releases notes before running:",
       "smart.codeLabel": "PowerShell SHA-256 Verification",
       "smart.copy": "Copy",
       "smart.copied": "Copied",
       "smart.foot":
         "After confirming the hash matches, click “More info → Run anyway” to proceed. An officially Microsoft-signed version will follow once Bicasa launches on the Microsoft Store.",
-      "download.ctaPrimary": "Choose Installer & Download (v0.3.3)",
+      "download.ctaPrimary": "Choose Installer & Download (v0.3.4)",
       "download.ctaAllReleases": "View GitHub Releases",
       "download.ctaPrivacy": "Read Privacy Policy",
 
@@ -150,7 +170,7 @@
       "dl.lead":
         "Choose the Windows installer package that fits your preference. Every download is served directly from the public GitHub Releases page.",
       "dl.metaVerLabel": "Version:",
-      "dl.metaVer": "v0.3.3",
+      "dl.metaVer": "v0.3.4",
       "dl.metaPlatformLabel": "Platform:",
       "dl.metaPlatform": "Windows 10 / 11 (64-bit x64)",
       "dl.metaLicenseLabel": "License:",
@@ -161,21 +181,21 @@
       "dl.opt1.title": "Standard Setup Wizard",
       "dl.opt1.desc":
         "Best choice for most users. Built-in zh-TW / English selector and an optional uninstaller checkbox to remove default app data (never deletes your photo library or custom cache folder).",
-      "dl.opt1.size": "Size: 19.3 MB · 64-bit x64",
+      "dl.opt1.size": "Size: 19.4 MB · 64-bit x64",
       "dl.opt1.btn": "Download setup.exe",
 
       "dl.opt2.type": "WiX Windows Installer",
       "dl.opt2.title": "MSI Package (繁體中文)",
       "dl.opt2.desc":
         "Native WiX Windows Installer (.msi) with a Traditional Chinese setup interface. Convenient for standard MSI deployment.",
-      "dl.opt2.size": "Size: 24.2 MB · 64-bit x64",
+      "dl.opt2.size": "Size: 24.3 MB · 64-bit x64",
       "dl.opt2.btn": "Download zh-TW.msi",
 
       "dl.opt3.type": "WiX Windows Installer",
       "dl.opt3.title": "MSI Package (English)",
       "dl.opt3.desc":
         "Native WiX Windows Installer (.msi) with an English setup interface. Convenient for standard MSI deployment.",
-      "dl.opt3.size": "Size: 24.2 MB · 64-bit x64",
+      "dl.opt3.size": "Size: 24.3 MB · 64-bit x64",
       "dl.opt3.btn": "Download en-US.msi",
 
       "dl.storeNote": "Officially signed version with OS auto-updates",
@@ -265,7 +285,7 @@
       "license.lead":
         "Bicasa is provided as freeware for personal, non-commercial use. This page summarizes the Bicasa EULA, optional AI model terms, and major third-party open-source components.",
       "license.metaVerLabel": "Version:",
-      "license.metaVer": "v0.3.3",
+      "license.metaVer": "v0.3.4",
       "license.metaTypeLabel": "License:",
       "license.metaType": "Freeware (Personal, Non-Commercial Use)",
       "license.metaPubLabel": "Copyright:",
@@ -338,9 +358,9 @@
       "meta.title.license": "授權條款與第三方聲明 — Bicasa",
       "meta.desc.license":
         "Bicasa 免費專有軟體授權條款（Freeware EULA）、選用 InsightFace 模型聲明與主要第三方開源元件致謝。",
-      "meta.title.download": "下載 Bicasa Windows 版（v0.3.3）",
+      "meta.title.download": "下載 Bicasa Windows 版（v0.3.4）",
       "meta.desc.download":
-        "選擇適合你的 Bicasa v0.3.3 Windows 安裝檔（NSIS 安裝精靈或繁體中文／英文 MSI），由 GitHub Releases 直連下載並附 SHA-256 校驗碼。",
+        "選擇適合你的 Bicasa v0.3.4 Windows 安裝檔（NSIS 安裝精靈或繁體中文／英文 MSI），由 GitHub Releases 直連下載並附 SHA-256 校驗碼。",
 
       /* Navigation & Common Chrome */
       "common.skip": "跳至主要內容",
@@ -366,7 +386,7 @@
       "hero.title": "為本機與 NAS 相片庫打造的現代暗房。",
       "hero.subtitle":
         "致敬經典 Picasa 的輕快直覺體驗，在數千個資料夾之間秒速瀏覽，搭配可選離線 AI 人臉辨識與非破壞性編輯——每一張照片永遠只留在你自己的硬碟裡。",
-      "hero.ctaDownload": "下載 Windows 版（v0.3.3）",
+      "hero.ctaDownload": "下載 Windows 版（v0.3.4）",
       "hero.ctaStore": "Microsoft Store（即將上架）",
       "hero.meta": "提供 .msi 與 setup.exe（64-bit x64）· 無須註冊帳號",
 
@@ -423,6 +443,26 @@
       "feat6.desc":
         "內建繁體中文與英文並自動偵測系統語系，同時開放使用者自行匯入 JSON 自訂語言包。",
 
+      /* Release Highlights — v0.3.4 */
+      "whatsNew.badge": "v0.3.4",
+      "whatsNew.title": "v0.3.4 更新重點",
+      "whatsNew.link": "完整更新紀錄",
+      "whatsNew.item1.title": "縮圖牆 8 欄穩定不抖動",
+      "whatsNew.item1.desc":
+        "鎖定版面計算規格，瀏覽大型資料夾時維持 8 欄穩定排列、捲動不再抖動。",
+      "whatsNew.item2.title": "離線圖庫偵測與安全重新定位",
+      "whatsNew.item2.desc":
+        "自動偵測離線磁碟或 NAS 共用資料夾，支援根目錄與子資料夾安全重新定位並保留索引紀錄。",
+      "whatsNew.item3.title": "單人相簿多選批次移出人物",
+      "whatsNew.item3.desc":
+        "在單一人物相簿內支援多選臉孔，一併批次移出至新的未命名人物。",
+      "whatsNew.item4.title": "一鍵 VACUUM INTO 資料庫備份",
+      "whatsNew.item4.desc":
+        "安全建立乾淨一致的 SQLite 資料庫備份檔，一鍵完成不中斷操作。",
+      "whatsNew.item5.title": "Ctrl+K 搜尋與檔案總管右鍵整合",
+      "whatsNew.item5.desc":
+        "支援 Ctrl+K 快速開啟搜尋，並可在目錄樹上按右鍵直接於檔案總管開啟資料夾。",
+
       /* Home — Download & System Requirements */
       "download.kicker": "下載與系統需求",
       "download.title": "在 Windows 10 / 11 上簡單安裝。",
@@ -446,15 +486,15 @@
       "dec.heifFormats": "HEIC / HEIF 影像解碼與預覽",
       "dec.rawFormats": "無內嵌預覽 RAW 檔案的備援解碼器",
 
-      "smart.title": "Windows SmartScreen 提示說明（v0.3.3 未簽章安裝檔）",
+      "smart.title": "Windows SmartScreen 提示說明（v0.3.4 未簽章安裝檔）",
       "smart.body":
-        "v0.3.3 本機安裝檔（.msi / setup.exe）尚未購買商業程式碼簽章憑證，下載後首次開啟可能會出現「Windows 已保護您的電腦 / 未知的發行者」提示。請先於 PowerShell 比對官方發布頁的 SHA-256 校驗碼：",
+        "v0.3.4 本機安裝檔（.msi / setup.exe）尚未購買商業程式碼簽章憑證，下載後首次開啟可能會出現「Windows 已保護您的電腦 / 未知的發行者」提示。請先於 PowerShell 比對官方發布頁的 SHA-256 校驗碼：",
       "smart.codeLabel": "PowerShell SHA-256 完整性校驗",
       "smart.copy": "複製指令",
       "smart.copied": "已複製",
       "smart.foot":
         "確認校驗碼完全相符後，點擊提示視窗中的「其他資訊 → 仍要執行」即可繼續安裝。未來正式上架 Microsoft Store 後，將提供微軟官方數位簽章版本。",
-      "download.ctaPrimary": "選擇安裝檔並下載（v0.3.3）",
+      "download.ctaPrimary": "選擇安裝檔並下載（v0.3.4）",
       "download.ctaAllReleases": "查看 GitHub Releases",
       "download.ctaPrivacy": "檢視隱私權政策",
 
@@ -463,7 +503,7 @@
       "dl.lead":
         "請選擇適合你的 Windows 安裝檔版本。所有檔案皆直接由公開的 GitHub Releases 提供下載。",
       "dl.metaVerLabel": "目前版本：",
-      "dl.metaVer": "v0.3.3",
+      "dl.metaVer": "v0.3.4",
       "dl.metaPlatformLabel": "支援平台：",
       "dl.metaPlatform": "Windows 10 / 11（64-bit x64）",
       "dl.metaLicenseLabel": "授權類型：",
@@ -474,21 +514,21 @@
       "dl.opt1.title": "標準安裝精靈",
       "dl.opt1.desc":
         "適合大多數使用者。內建繁中／英文選擇器，解除安裝時可勾選一併清除預設 App 資料（絕不會刪除相片圖庫或自訂快取資料夾）。",
-      "dl.opt1.size": "檔案大小：19.3 MB · 64-bit x64",
+      "dl.opt1.size": "檔案大小：19.4 MB · 64-bit x64",
       "dl.opt1.btn": "下載 setup.exe",
 
       "dl.opt2.type": "WiX Windows Installer",
       "dl.opt2.title": "MSI 安裝檔（繁體中文）",
       "dl.opt2.desc":
         "原生 WiX Windows Installer（.msi）套件，採繁體中文安裝介面，適合習慣使用標準 MSI 部署的使用者。",
-      "dl.opt2.size": "檔案大小：24.2 MB · 64-bit x64",
+      "dl.opt2.size": "檔案大小：24.3 MB · 64-bit x64",
       "dl.opt2.btn": "下載 zh-TW.msi",
 
       "dl.opt3.type": "WiX Windows Installer",
       "dl.opt3.title": "MSI 安裝檔（English）",
       "dl.opt3.desc":
         "原生 WiX Windows Installer（.msi）套件，採英文安裝介面，適合習慣使用標準 MSI 部署的使用者。",
-      "dl.opt3.size": "檔案大小：24.2 MB · 64-bit x64",
+      "dl.opt3.size": "檔案大小：24.3 MB · 64-bit x64",
       "dl.opt3.btn": "下載 en-US.msi",
 
       "dl.storeNote": "微軟官方簽章版本，支援系統自動更新",
@@ -577,7 +617,7 @@
       "license.lead":
         "Bicasa 採免費專有軟體授權（Freeware），僅供個人非商業使用。本頁彙整 EULA 條款、選用 AI 模型說明與主要第三方開源元件致謝。",
       "license.metaVerLabel": "版本：",
-      "license.metaVer": "v0.3.3",
+      "license.metaVer": "v0.3.4",
       "license.metaTypeLabel": "授權類型：",
       "license.metaType": "免費專有軟體（個人非商業使用）",
       "license.metaPubLabel": "版權所有：",

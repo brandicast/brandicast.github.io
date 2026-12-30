@@ -1,6 +1,6 @@
 /* ==========================================================================
    Bicasa Official Site — Warm-Slate & Daylight Design System
-   Aligned with Bicasa v0.3.3 default theme (warm-slate) and daylight mode
+   Aligned with Bicasa v0.3.4 default theme (warm-slate) and daylight mode
    Zero external dependencies · Strictly relative assets · WCAG AA compliant
    ========================================================================== */
 
@@ -72,7 +72,7 @@
   --doc-max: 840px;
 }
 
-/* Daylight (Light Theme) aligned with Bicasa v0.3.3 daylight palette */
+/* Daylight (Light Theme) aligned with Bicasa v0.3.4 daylight palette */
 html[data-theme="daylight"] {
   color-scheme: light;
 
@@ -1240,6 +1240,110 @@ html[data-theme="daylight"] .theme-toggle .icon-moon {
   color: var(--text-secondary);
 }
 
+/* Release Highlights (What's New)
+   ========================================================================== */
+.whats-new-card {
+  margin-top: 24px;
+  padding: 24px 26px;
+  border-radius: var(--radius-md);
+  background: var(--bg-sidebar);
+  border: 1px solid var(--border-subtle);
+}
+
+.download-subsection .whats-new-card {
+  margin-top: 0;
+}
+
+.whats-new-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.whats-new-title-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.whats-new-badge {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--accent-text);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-pill);
+  padding: 5px 10px;
+  white-space: nowrap;
+}
+
+.whats-new-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.012em;
+  color: var(--text-primary);
+}
+
+.whats-new-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--accent-text);
+  white-space: nowrap;
+}
+
+.whats-new-link svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.whats-new-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.whats-new-item {
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.whats-new-item:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.whats-new-item strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.whats-new-item p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
 /* Download & System Requirements
    ========================================================================== */
 .download-grid {
@@ -2017,6 +2121,14 @@ html[data-theme="daylight"] .theme-toggle .icon-moon {
     grid-template-columns: 1fr;
   }
 
+  .whats-new-list {
+    grid-template-columns: 1fr;
+  }
+
+  .whats-new-item:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
+
   .doc-page {
     padding: 40px 0 64px;
   }
@@ -2086,7 +2198,8 @@ html[data-theme="daylight"] .theme-toggle .icon-moon {
 
   .callout-warn,
   .feature-card,
-  .info-card {
+  .info-card,
+  .whats-new-card {
     padding: 20px 18px;
   }
 

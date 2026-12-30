@@ -23,7 +23,7 @@
         <a class="brand" href="./" data-i18n-aria="aria.home" aria-label="Bicasa home">
           <img src="./assets/icon-256.png" alt="" width="30" height="30" />
           <span>Bicasa</span>
-          <span class="brand-version">v0.3.3</span>
+          <span class="brand-version">v0.3.4</span>
         </a>
 
         <nav class="nav-desktop" data-i18n-aria="aria.nav" aria-label="Primary navigation">
@@ -108,7 +108,7 @@
                   <path d="m7 10 5 5 5-5" />
                   <path d="M5 21h14" />
                 </svg>
-                <span data-i18n="hero.ctaDownload">Download for Windows (v0.3.3)</span>
+                <span data-i18n="hero.ctaDownload">Download for Windows (v0.3.4)</span>
               </a>
 
               <span class="store-badge" aria-label="Microsoft Store status">
@@ -437,6 +437,60 @@
               </p>
             </article>
           </div>
+
+          <aside class="whats-new-card" aria-labelledby="whats-new-heading">
+            <div class="whats-new-header">
+              <div class="whats-new-title-group">
+                <span class="whats-new-badge" data-i18n="whatsNew.badge">v0.3.4</span>
+                <h3 id="whats-new-heading" class="whats-new-title" data-i18n="whatsNew.title">
+                  What’s New in v0.3.4
+                </h3>
+              </div>
+              <a
+                class="whats-new-link"
+                href="https://github.com/brandicast/bicasa/releases/tag/v0.3.4"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span data-i18n="whatsNew.link">Full release notes</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+            <ul class="whats-new-list">
+              <li class="whats-new-item">
+                <strong data-i18n="whatsNew.item1.title">Stable 8-Column Thumbnail Grid</strong>
+                <p data-i18n="whatsNew.item1.desc">
+                  Locked layout metrics keep 8-column browsing steady and jitter-free while scrolling large folders.
+                </p>
+              </li>
+              <li class="whats-new-item">
+                <strong data-i18n="whatsNew.item2.title">Offline Library Detection &amp; Safe Relocation</strong>
+                <p data-i18n="whatsNew.item2.desc">
+                  Detects disconnected drives or NAS shares and safely relocates root folders or subfolders without losing metadata.
+                </p>
+              </li>
+              <li class="whats-new-item">
+                <strong data-i18n="whatsNew.item3.title">Batch Face Reassignment in People View</strong>
+                <p data-i18n="whatsNew.item3.desc">
+                  Multi-select faces inside a single person album and move them out together into a new unnamed person.
+                </p>
+              </li>
+              <li class="whats-new-item">
+                <strong data-i18n="whatsNew.item4.title">One-Click Database Backup (VACUUM INTO)</strong>
+                <p data-i18n="whatsNew.item4.desc">
+                  Create clean, consistent SQLite backups safely in one click without stopping your workflow.
+                </p>
+              </li>
+              <li class="whats-new-item">
+                <strong data-i18n="whatsNew.item5.title">Faster Navigation &amp; Explorer Integration</strong>
+                <p data-i18n="whatsNew.item5.desc">
+                  Jump straight into search with Ctrl+K and right-click any folder in the tree to open it in File Explorer.
+                </p>
+              </li>
+            </ul>
+          </aside>
         </div>
       </section>
 
@@ -511,20 +565,20 @@
                 <path d="M10.3 3.9 2.2 18a2 2 0 0 0 1.7 3h16.2a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z" />
               </svg>
               <h3 class="callout-title" data-i18n="smart.title">
-                Windows Defender SmartScreen Notice (Unsigned v0.3.3 Installers)
+                Windows Defender SmartScreen Notice (Unsigned v0.3.4 Installers)
               </h3>
             </div>
             <p class="callout-body" data-i18n="smart.body">
-              The direct v0.3.3 installers (.msi / setup.exe) do not yet carry a commercial Code Signing Certificate, so Windows may display an “Unknown publisher” warning on first launch. Please verify the SHA-256 checksum against the GitHub Releases notes before running:
+              The direct v0.3.4 installers (.msi / setup.exe) do not yet carry a commercial Code Signing Certificate, so Windows may display an “Unknown publisher” warning on first launch. Please verify the SHA-256 checksum against the GitHub Releases notes before running:
             </p>
             <div class="code-block">
               <div class="code-bar">
                 <span data-i18n="smart.codeLabel">PowerShell SHA-256 Verification</span>
                 <button type="button" class="copy-btn" data-copy-target="sha256-cmd" data-i18n="smart.copy">Copy</button>
               </div>
-              <pre><code id="sha256-cmd">Get-FileHash -Algorithm SHA256 .\Bicasa_0.3.3_x64-setup.exe
-Get-FileHash -Algorithm SHA256 .\Bicasa_0.3.3_x64_zh-TW.msi
-Get-FileHash -Algorithm SHA256 .\Bicasa_0.3.3_x64_en-US.msi</code></pre>
+              <pre><code id="sha256-cmd">Get-FileHash -Algorithm SHA256 .\Bicasa_0.3.4_x64-setup.exe
+Get-FileHash -Algorithm SHA256 .\Bicasa_0.3.4_x64_zh-TW.msi
+Get-FileHash -Algorithm SHA256 .\Bicasa_0.3.4_x64_en-US.msi</code></pre>
             </div>
             <p class="callout-foot" data-i18n="smart.foot">
               After confirming the hash matches, click “More info → Run anyway” to proceed. An officially Microsoft-signed version will follow once Bicasa launches on the Microsoft Store.
@@ -538,11 +592,11 @@ Get-FileHash -Algorithm SHA256 .\Bicasa_0.3.3_x64_en-US.msi</code></pre>
                 <path d="m7 10 5 5 5-5" />
                 <path d="M5 21h14" />
               </svg>
-              <span data-i18n="download.ctaPrimary">Choose Installer &amp; Download (v0.3.3)</span>
+              <span data-i18n="download.ctaPrimary">Choose Installer &amp; Download (v0.3.4)</span>
             </a>
             <a
               class="nav-link"
-              href="https://github.com/brandicast/bicasa/releases/latest"
+              href="https://github.com/brandicast/bicasa/releases/tag/v0.3.4"
               target="_blank"
               rel="noopener noreferrer"
               data-i18n="download.ctaAllReleases"
