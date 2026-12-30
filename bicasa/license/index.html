@@ -20,15 +20,23 @@
 
     <header class="site-header">
       <div class="container header-inner">
-        <a class="brand" href="../" data-i18n-aria="aria.home" aria-label="Bicasa home">
-          <img src="../assets/icon-256.png" alt="" width="30" height="30" />
-          <span>Bicasa</span>
-          <span class="brand-version">v0.3.4</span>
-        </a>
+        <div class="brand-group">
+          <a class="brand" href="../" data-i18n-aria="aria.home" aria-label="Bicasa home">
+            <img src="../assets/icon-256.png" alt="" width="30" height="30" />
+            <span>Bicasa</span>
+          </a>
+          <a
+            class="brand-version"
+            href="../changelog/"
+            data-i18n-aria="aria.versionChangelog"
+            aria-label="View v0.3.4 changelog"
+          >v0.3.4</a>
+        </div>
 
         <nav class="nav-desktop" data-i18n-aria="aria.nav" aria-label="Primary navigation">
           <a class="nav-link" href="../#features" data-i18n="nav.features">Features</a>
           <a class="nav-link" href="../download/" data-i18n="nav.download">Download</a>
+          <a class="nav-link" href="../changelog/" data-i18n="nav.changelog">Changelog</a>
           <a class="nav-link" href="../privacy/" data-i18n="nav.privacy">Privacy Policy</a>
           <a class="nav-link" href="./" aria-current="page" data-i18n="nav.license">License</a>
         </nav>
@@ -76,6 +84,7 @@
         <div class="nav-mobile-links">
           <a class="nav-link" href="../#features" data-i18n="nav.features">Features</a>
           <a class="nav-link" href="../download/" data-i18n="nav.download">Download</a>
+          <a class="nav-link" href="../changelog/" data-i18n="nav.changelog">Changelog</a>
           <a class="nav-link" href="../privacy/" data-i18n="nav.privacy">Privacy Policy</a>
           <a class="nav-link" href="./" aria-current="page" data-i18n="nav.license">License</a>
         </div>
@@ -274,6 +283,7 @@
         </div>
         <div class="footer-links">
           <a href="../download/" data-i18n="footer.download">Download</a>
+          <a href="../changelog/" data-i18n="footer.changelog">Changelog</a>
           <a href="../privacy/" data-i18n="footer.privacy">Privacy Policy</a>
           <a href="./" data-i18n="footer.license">License &amp; Notices</a>
           <a href="https://github.com/brandicast/bicasa" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">GitHub</a>

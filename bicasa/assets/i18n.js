@@ -27,16 +27,21 @@
       "meta.title.download": "Download Bicasa for Windows (v0.3.4)",
       "meta.desc.download":
         "Choose your preferred Bicasa v0.3.4 Windows installer (NSIS setup wizard or Traditional Chinese / English MSI) with direct GitHub Releases downloads and SHA-256 checksums.",
+      "meta.title.changelog": "Changelog — Bicasa",
+      "meta.desc.changelog":
+        "Complete Bicasa release history and version changelog for Windows — new features, bug fixes, and security improvements.",
 
       /* Navigation & Common Chrome */
       "common.skip": "Skip to content",
       "aria.home": "Bicasa home",
+      "aria.versionChangelog": "View v0.3.4 changelog",
       "aria.nav": "Primary navigation",
       "aria.langSwitch": "Language switcher",
       "aria.themeToggle": "Switch between warm-slate dark and daylight light theme",
       "aria.menuOpen": "Toggle navigation menu",
       "nav.features": "Features",
       "nav.download": "Download",
+      "nav.changelog": "Changelog",
       "nav.privacy": "Privacy Policy",
       "nav.license": "License",
       "footer.copy": "© 2026 brandicast. All rights reserved.",
@@ -44,6 +49,7 @@
       "footer.privacy": "Privacy Policy",
       "footer.license": "License & Notices",
       "footer.download": "Download",
+      "footer.changelog": "Changelog",
       "footer.github": "GitHub",
       "doc.backHome": "Back to Bicasa Home",
 
@@ -207,6 +213,17 @@
       "dl.checksum.hash": "SHA-256",
       "dl.reqTitle": "System Requirements & Optional Decoders",
 
+      /* Changelog Page */
+      "changelog.title": "Changelog",
+      "changelog.lead":
+        "Track every milestone in Bicasa — new features, stability fixes, and security hardening across releases.",
+      "changelog.metaLatestLabel": "Latest:",
+      "changelog.metaLatest": "v0.3.4 (2026-12-30)",
+      "changelog.metaSourceLabel": "Archive:",
+      "changelog.metaSourceLink": "GitHub Releases",
+      "changelog.noscript":
+        "JavaScript is required to render the full changelog timeline. You can also view releases directly on GitHub.",
+
       /* Privacy Policy Page */
       "privacy.title": "Privacy Policy",
       "privacy.lead":
@@ -361,16 +378,21 @@
       "meta.title.download": "下載 Bicasa Windows 版（v0.3.4）",
       "meta.desc.download":
         "選擇適合你的 Bicasa v0.3.4 Windows 安裝檔（NSIS 安裝精靈或繁體中文／英文 MSI），由 GitHub Releases 直連下載並附 SHA-256 校驗碼。",
+      "meta.title.changelog": "更新紀錄 — Bicasa",
+      "meta.desc.changelog":
+        "Bicasa Windows 版完整版本更新紀錄，包含各里程碑的新功能、問題修正與資安發布說明。",
 
       /* Navigation & Common Chrome */
       "common.skip": "跳至主要內容",
       "aria.home": "返回 Bicasa 首頁",
+      "aria.versionChangelog": "檢視 v0.3.4 更新紀錄",
       "aria.nav": "主要導覽",
       "aria.langSwitch": "語言切換",
       "aria.themeToggle": "切換暖灰深色與日光淺色佈景",
       "aria.menuOpen": "展開或收合導覽選單",
       "nav.features": "功能亮點",
       "nav.download": "下載安裝",
+      "nav.changelog": "更新紀錄",
       "nav.privacy": "隱私權政策",
       "nav.license": "授權條款",
       "footer.copy": "© 2026 brandicast. All rights reserved.",
@@ -378,6 +400,7 @@
       "footer.privacy": "隱私權政策",
       "footer.license": "授權與第三方聲明",
       "footer.download": "下載安裝",
+      "footer.changelog": "更新紀錄",
       "footer.github": "GitHub",
       "doc.backHome": "返回 Bicasa 首頁",
 
@@ -539,6 +562,17 @@
       "dl.checksum.size": "大小",
       "dl.checksum.hash": "SHA-256",
       "dl.reqTitle": "系統需求與選用解碼器",
+
+      /* Changelog Page */
+      "changelog.title": "更新紀錄",
+      "changelog.lead":
+        "完整瀏覽 Bicasa 每個公開里程碑的新功能、穩定性修正與資安強化，無須跳轉外部頁面即可掌握更新脈絡。",
+      "changelog.metaLatestLabel": "最新版本：",
+      "changelog.metaLatest": "v0.3.4（2026-12-30）",
+      "changelog.metaSourceLabel": "發布存檔：",
+      "changelog.metaSourceLink": "GitHub Releases",
+      "changelog.noscript":
+        "需啟用 JavaScript 以顯示完整版本時間軸，您亦可直接前往 GitHub Releases 檢視。",
 
       /* Privacy Policy Page */
       "privacy.title": "隱私權政策",
@@ -765,6 +799,12 @@
       var btn = langButtons[k];
       btn.setAttribute("aria-pressed", btn.getAttribute("data-lang") === lang ? "true" : "false");
     }
+
+    try {
+      document.dispatchEvent(new CustomEvent("bicasa:langchange", { detail: { lang: lang } }));
+    } catch (_) {
+      /* Ignore CustomEvent failure in legacy environments */
+    }
   }
 
   function setupLangButtons() {
@@ -916,6 +956,10 @@
       });
     }
   }
+
+  window.BICASA_GET_LANG = function () {
+    return currentLang;
+  };
 
   function init() {
     applyTheme(currentTheme);
