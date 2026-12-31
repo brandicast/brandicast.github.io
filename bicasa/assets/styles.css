@@ -644,6 +644,47 @@ html[data-theme="daylight"] .theme-toggle .icon-moon {
   flex-shrink: 0;
 }
 
+.store-badge-link {
+  text-decoration: none;
+  cursor: pointer;
+  background: var(--bg-surface);
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+  font-weight: 600;
+  transition: background-color 140ms var(--ease-out), border-color 140ms var(--ease-out), color 140ms var(--ease-out), transform 140ms var(--ease-out);
+}
+
+.store-badge-link svg {
+  color: var(--accent-text);
+  transition: color 140ms var(--ease-out), transform 140ms var(--ease-out);
+}
+
+.store-badge-link .store-ext-icon {
+  width: 14px;
+  height: 14px;
+  color: var(--text-secondary);
+}
+
+.store-badge-link:hover {
+  background: var(--bg-surface-hover);
+  border-color: var(--accent-border-hover);
+  color: var(--text-primary);
+}
+
+.store-badge-link:hover .store-ext-icon {
+  color: var(--accent-text);
+  transform: translate(1px, -1px);
+}
+
+.store-badge-link:active {
+  transform: translateY(1px);
+}
+
+.store-badge-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 .hero-meta {
   margin: 0;
   font-size: 13px;
@@ -2015,6 +2056,51 @@ html[data-theme="daylight"] .theme-toggle .icon-moon {
   height: 15px;
   color: var(--text-muted);
   flex-shrink: 0;
+}
+
+.alt-store-link {
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 140ms var(--ease-out), border-color 140ms var(--ease-out), color 140ms var(--ease-out), transform 140ms var(--ease-out);
+}
+
+.alt-store-link svg {
+  color: var(--accent-text);
+  transition: color 140ms var(--ease-out), transform 140ms var(--ease-out);
+}
+
+.alt-store-link .store-ext-icon {
+  width: 13px;
+  height: 13px;
+  color: var(--text-secondary);
+}
+
+.alt-store-link:hover {
+  background: var(--bg-surface-hover);
+  border-color: var(--accent-border-hover);
+  color: var(--text-primary);
+}
+
+.alt-store-link:hover .store-ext-icon {
+  color: var(--accent-text);
+  transform: translate(1px, -1px);
+}
+
+.alt-store-link:active {
+  transform: translateY(1px);
+}
+
+.alt-store-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .alt-store-note {

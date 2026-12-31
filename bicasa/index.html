@@ -120,19 +120,29 @@
                 <span data-i18n="hero.ctaDownload">Download for Windows (v0.3.4)</span>
               </a>
 
-              <span class="store-badge" aria-label="Microsoft Store status">
+              <a
+                class="store-badge store-badge-link"
+                href="https://apps.microsoft.com/detail/9PNC3MPGGM10"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n-aria="aria.storeLink"
+                aria-label="Get Bicasa on Microsoft Store (v0.3.3)"
+              >
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <rect x="3" y="3" width="8" height="8" rx="1" />
                   <rect x="13" y="3" width="8" height="8" rx="1" />
                   <rect x="3" y="13" width="8" height="8" rx="1" />
                   <rect x="13" y="13" width="8" height="8" rx="1" />
                 </svg>
-                <span data-i18n="hero.ctaStore">Microsoft Store (Coming Soon)</span>
-              </span>
+                <span data-i18n="hero.ctaStore">Microsoft Store (v0.3.3)</span>
+                <svg class="store-ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10" />
+                </svg>
+              </a>
             </div>
 
             <p class="hero-meta" data-i18n="hero.meta">
-              Provides .msi and setup.exe (64-bit x64) · No account required
+              Microsoft Store (signed v0.3.3) · Direct .msi / setup.exe (v0.3.4, x64) · No account required
             </p>
           </div>
 
@@ -370,9 +380,9 @@
                   <path d="M13 2 4 14h7l-1 8 9-12h-7z" />
                 </svg>
               </div>
-              <h3 class="feature-title" data-i18n="feat1.title">Instant NAS Library Browsing</h3>
+              <h3 class="feature-title" data-i18n="feat1.title">Built for Large Local &amp; NAS Libraries</h3>
               <p class="feature-desc" data-i18n="feat1.desc">
-                Lazy-loaded folder trees and a local SSD WebP thumbnail cache keep 2,300+ folders responsive from the moment you open Bicasa — no startup freezes.
+                Lazy-loaded folder trees and a local SSD WebP thumbnail cache keep 2,300+ SMB/NAS folders responsive with zero startup freezes. Offline drives never wipe your index — safely relocate moved folders while keeping all tags and edits.
               </p>
             </article>
 
@@ -387,7 +397,7 @@
               </div>
               <h3 class="feature-title" data-i18n="feat2.title">100% Offline AI Face Recognition</h3>
               <p class="feature-desc" data-i18n="feat2.desc">
-                Opt-in DirectML GPU acceleration for AMD, NVIDIA, and Intel graphics with automatic CPU fallback. Filter group photos with multi-person AND / OR logic.
+                Opt-in on-device inference with no account, cloud upload, photo limits, or subscription. DirectML accelerates AMD, NVIDIA, and Intel GPUs with polite CPU fallback — plus multi-person AND / OR filtering to find group photos.
               </p>
             </article>
 
@@ -398,9 +408,9 @@
                   <path d="M18 22V8a2 2 0 0 0-2-2H2" />
                 </svg>
               </div>
-              <h3 class="feature-title" data-i18n="feat3.title">Non-Destructive Editing &amp; Export</h3>
+              <h3 class="feature-title" data-i18n="feat3.title">Folder-First, Non-Destructive &amp; Safe Export</h3>
               <p class="feature-desc" data-i18n="feat3.desc">
-                Built-in crop and straighten never silently overwrite originals. Batch export cross-folder filter results to a local drive while preserving folder structure.
+                Your photos stay in your own folders — never locked inside a proprietary vault. Built-in crop and straighten never overwrite originals, and batch export copies filtered results to local/USB drives while preserving folder structure.
               </p>
             </article>
 
@@ -412,9 +422,9 @@
                   <path d="m3 12 9 5 9-5" />
                 </svg>
               </div>
-              <h3 class="feature-title" data-i18n="feat4.title">Plugin-Based Special Formats</h3>
+              <h3 class="feature-title" data-i18n="feat4.title">Lightweight Core, Plugin-Based Formats</h3>
               <p class="feature-desc" data-i18n="feat4.desc">
-                Blazing native support for everyday images and MP4/WebM video, with optional external plugins for HEIC, RAW, and FFmpeg legacy video decoding.
+                Fast native Rust decoding for everyday images and MP4/WebM video, keeping the installer lean while supporting optional external plugins for HEIC, RAW, and FFmpeg legacy video formats.
               </p>
             </article>
 
@@ -425,9 +435,9 @@
                   <path d="m9 12 2 2 4-4" />
                 </svg>
               </div>
-              <h3 class="feature-title" data-i18n="feat5.title">Local-Only, Zero Telemetry</h3>
+              <h3 class="feature-title" data-i18n="feat5.title">Zero Telemetry &amp; Full Data Ownership</h3>
               <p class="feature-desc" data-i18n="feat5.desc">
-                Every thumbnail, index, edit recipe, and face embedding stays on your own disk. Relocate cache and AI files together via one custom storage directory.
+                Every index, thumbnail, edit recipe, and face vector stays strictly on your own disk. Move cache and AI files together via one custom storage folder, and back up your SQLite database in one click.
               </p>
             </article>
 
@@ -505,7 +515,7 @@
             <span class="section-kicker" data-i18n="download.kicker">Download &amp; Requirements</span>
             <h2 class="section-title" data-i18n="download.title">Simple setup on Windows 10 and 11.</h2>
             <p class="section-desc" data-i18n="download.desc">
-              Grab the latest release from GitHub Releases as a Windows Installer (.msi) or NSIS setup wizard (setup.exe).
+              Install the officially Microsoft-signed version from the Microsoft Store (currently v0.3.3), or grab the latest v0.3.4 installer (.msi / setup.exe) from GitHub Releases.
             </p>
           </div>
 
@@ -585,7 +595,7 @@ Get-FileHash -Algorithm SHA256 .\Bicasa_0.3.4_x64_zh-TW.msi
 Get-FileHash -Algorithm SHA256 .\Bicasa_0.3.4_x64_en-US.msi</code></pre>
             </div>
             <p class="callout-foot" data-i18n="smart.foot">
-              After confirming the hash matches, click “More info → Run anyway” to proceed. An officially Microsoft-signed version will follow once Bicasa launches on the Microsoft Store.
+              After confirming the hash matches, click “More info → Run anyway” to proceed. Prefer zero SmartScreen prompts? Install the officially Microsoft-signed version from the Microsoft Store (currently v0.3.3; v0.3.4 update in review).
             </p>
           </div>
 
@@ -597,6 +607,25 @@ Get-FileHash -Algorithm SHA256 .\Bicasa_0.3.4_x64_en-US.msi</code></pre>
                 <path d="M5 21h14" />
               </svg>
               <span data-i18n="download.ctaPrimary">Choose Installer &amp; Download (v0.3.4)</span>
+            </a>
+            <a
+              class="store-badge store-badge-link"
+              href="https://apps.microsoft.com/detail/9PNC3MPGGM10"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n-aria="aria.storeLink"
+              aria-label="Get Bicasa on Microsoft Store (v0.3.3)"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="8" height="8" rx="1" />
+                <rect x="13" y="3" width="8" height="8" rx="1" />
+                <rect x="3" y="13" width="8" height="8" rx="1" />
+                <rect x="13" y="13" width="8" height="8" rx="1" />
+              </svg>
+              <span data-i18n="download.ctaStore">Get on Microsoft Store (v0.3.3)</span>
+              <svg class="store-ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg>
             </a>
             <a
               class="nav-link"

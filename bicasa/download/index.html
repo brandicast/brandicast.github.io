@@ -106,7 +106,7 @@
             <h1 class="doc-title" data-i18n="dl.title">Download Bicasa</h1>
           </div>
           <p class="doc-lead" data-i18n="dl.lead">
-            Choose the Windows installer package that fits your preference. Every download is served directly from the public GitHub Releases page.
+            Choose the Windows installer package that fits your preference. Every direct installer is served from GitHub Releases (v0.3.4), or install the officially signed build from the Microsoft Store (currently v0.3.3).
           </p>
           <div class="doc-meta-strip">
             <span><strong data-i18n="dl.metaVerLabel">Version:</strong> <span data-i18n="dl.metaVer">v0.3.4</span></span>
@@ -204,16 +204,26 @@
 
           <div class="alt-channels">
             <div class="alt-channels-left">
-              <span class="alt-store-pill">
+              <a
+                class="alt-store-pill alt-store-link"
+                href="https://apps.microsoft.com/detail/9PNC3MPGGM10"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n-aria="aria.storeLink"
+                aria-label="Get Bicasa on Microsoft Store (v0.3.3)"
+              >
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <rect x="3" y="3" width="8" height="8" rx="1" />
                   <rect x="13" y="3" width="8" height="8" rx="1" />
                   <rect x="3" y="13" width="8" height="8" rx="1" />
                   <rect x="13" y="13" width="8" height="8" rx="1" />
                 </svg>
-                <span data-i18n="hero.ctaStore">Microsoft Store (Coming Soon)</span>
-              </span>
-              <span class="alt-store-note" data-i18n="dl.storeNote">Officially signed version with OS auto-updates</span>
+                <span data-i18n="hero.ctaStore">Microsoft Store (v0.3.3)</span>
+                <svg class="store-ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10" />
+                </svg>
+              </a>
+              <span class="alt-store-note" data-i18n="dl.storeNote">Officially Microsoft-signed with OS auto-updates · Currently v0.3.3 (v0.3.4 update in review)</span>
             </div>
 
             <a
@@ -340,7 +350,7 @@ Get-FileHash -Algorithm SHA256 .\Bicasa_0.3.4_x64_zh-TW.msi
 Get-FileHash -Algorithm SHA256 .\Bicasa_0.3.4_x64_en-US.msi</code></pre>
             </div>
             <p class="callout-foot" data-i18n="smart.foot">
-              After confirming the hash matches, click “More info → Run anyway” to proceed. An officially Microsoft-signed version will follow once Bicasa launches on the Microsoft Store.
+              After confirming the hash matches, click “More info → Run anyway” to proceed. Prefer zero SmartScreen prompts? Install the officially Microsoft-signed version from the Microsoft Store (currently v0.3.3; v0.3.4 update in review).
             </p>
           </div>
         </section>

@@ -39,6 +39,7 @@
       "aria.langSwitch": "Language switcher",
       "aria.themeToggle": "Switch between warm-slate dark and daylight light theme",
       "aria.menuOpen": "Toggle navigation menu",
+      "aria.storeLink": "Get Bicasa on Microsoft Store (v0.3.3)",
       "nav.features": "Features",
       "nav.download": "Download",
       "nav.changelog": "Changelog",
@@ -59,8 +60,9 @@
       "hero.subtitle":
         "Inspired by classic Picasa, Bicasa delivers instant browsing across thousands of folders, optional offline AI face recognition, and non-destructive editing — keeping every photo strictly on your own drives.",
       "hero.ctaDownload": "Download for Windows (v0.3.4)",
-      "hero.ctaStore": "Microsoft Store (Coming Soon)",
-      "hero.meta": "Provides .msi and setup.exe (64-bit x64) · No account required",
+      "hero.ctaStore": "Microsoft Store (v0.3.3)",
+      "hero.meta":
+        "Microsoft Store (signed v0.3.3) · Direct .msi / setup.exe (v0.3.4, x64) · No account required",
 
       /* Home — Mockup Window */
       "mock.root": "All Media",
@@ -97,21 +99,21 @@
       "features.desc":
         "Every layer is designed around native Rust performance, clean darkroom ergonomics, and absolute respect for your files.",
 
-      "feat1.title": "Instant NAS Library Browsing",
+      "feat1.title": "Built for Large Local & NAS Libraries",
       "feat1.desc":
-        "Lazy-loaded folder trees and a local SSD WebP thumbnail cache keep 2,300+ folders responsive from the moment you open Bicasa — no startup freezes.",
+        "Lazy-loaded folder trees and a local SSD WebP thumbnail cache keep 2,300+ SMB/NAS folders responsive with zero startup freezes. Offline drives never wipe your index — safely relocate moved folders while keeping all tags and edits.",
       "feat2.title": "100% Offline AI Face Recognition",
       "feat2.desc":
-        "Opt-in DirectML GPU acceleration for AMD, NVIDIA, and Intel graphics with automatic CPU fallback. Filter group photos with multi-person AND / OR logic.",
-      "feat3.title": "Non-Destructive Editing & Export",
+        "Opt-in on-device inference with no account, cloud upload, photo limits, or subscription. DirectML accelerates AMD, NVIDIA, and Intel GPUs with polite CPU fallback — plus multi-person AND / OR filtering to find group photos.",
+      "feat3.title": "Folder-First, Non-Destructive & Safe Export",
       "feat3.desc":
-        "Built-in crop and straighten never silently overwrite originals. Batch export cross-folder filter results to a local drive while preserving folder structure.",
-      "feat4.title": "Plugin-Based Special Formats",
+        "Your photos stay in your own folders — never locked inside a proprietary vault. Built-in crop and straighten never overwrite originals, and batch export copies filtered results to local/USB drives while preserving folder structure.",
+      "feat4.title": "Lightweight Core, Plugin-Based Formats",
       "feat4.desc":
-        "Blazing native support for everyday images and MP4/WebM video, with optional external plugins for HEIC, RAW, and FFmpeg legacy video decoding.",
-      "feat5.title": "Local-Only, Zero Telemetry",
+        "Fast native Rust decoding for everyday images and MP4/WebM video, keeping the installer lean while supporting optional external plugins for HEIC, RAW, and FFmpeg legacy video formats.",
+      "feat5.title": "Zero Telemetry & Full Data Ownership",
       "feat5.desc":
-        "Every thumbnail, index, edit recipe, and face embedding stays on your own disk. Relocate cache and AI files together via one custom storage directory.",
+        "Every index, thumbnail, edit recipe, and face vector stays strictly on your own disk. Move cache and AI files together via one custom storage folder, and back up your SQLite database in one click.",
       "feat6.title": "Multilingual & Custom Packs",
       "feat6.desc":
         "Built-in Traditional Chinese and English with automatic system language detection, plus easy import for custom JSON language packs.",
@@ -140,7 +142,7 @@
       "download.kicker": "Download & Requirements",
       "download.title": "Simple setup on Windows 10 and 11.",
       "download.desc":
-        "Grab the latest release from GitHub Releases as a Windows Installer (.msi) or NSIS setup wizard (setup.exe).",
+        "Install the officially Microsoft-signed version from the Microsoft Store (currently v0.3.3), or grab the latest v0.3.4 installer (.msi / setup.exe) from GitHub Releases.",
 
       "req.title": "System Requirements",
       "req.osLabel": "Operating System",
@@ -166,15 +168,16 @@
       "smart.copy": "Copy",
       "smart.copied": "Copied",
       "smart.foot":
-        "After confirming the hash matches, click “More info → Run anyway” to proceed. An officially Microsoft-signed version will follow once Bicasa launches on the Microsoft Store.",
+        "After confirming the hash matches, click “More info → Run anyway” to proceed. Prefer zero SmartScreen prompts? Install the officially Microsoft-signed version from the Microsoft Store (currently v0.3.3; v0.3.4 update in review).",
       "download.ctaPrimary": "Choose Installer & Download (v0.3.4)",
+      "download.ctaStore": "Get on Microsoft Store (v0.3.3)",
       "download.ctaAllReleases": "View GitHub Releases",
       "download.ctaPrivacy": "Read Privacy Policy",
 
       /* Download Selection Page */
       "dl.title": "Download Bicasa",
       "dl.lead":
-        "Choose the Windows installer package that fits your preference. Every download is served directly from the public GitHub Releases page.",
+        "Choose the Windows installer package that fits your preference. Every direct installer is served from GitHub Releases (v0.3.4), or install the officially signed build from the Microsoft Store (currently v0.3.3).",
       "dl.metaVerLabel": "Version:",
       "dl.metaVer": "v0.3.4",
       "dl.metaPlatformLabel": "Platform:",
@@ -204,7 +207,8 @@
       "dl.opt3.size": "Size: 24.3 MB · 64-bit x64",
       "dl.opt3.btn": "Download en-US.msi",
 
-      "dl.storeNote": "Officially signed version with OS auto-updates",
+      "dl.storeNote":
+        "Officially Microsoft-signed with OS auto-updates · Currently v0.3.3 (v0.3.4 update in review)",
       "dl.allVersions": "View all versions & release notes on GitHub",
 
       "dl.checksum.title": "SHA-256 Checksums & Verification",
@@ -390,6 +394,7 @@
       "aria.langSwitch": "語言切換",
       "aria.themeToggle": "切換暖灰深色與日光淺色佈景",
       "aria.menuOpen": "展開或收合導覽選單",
+      "aria.storeLink": "前往 Microsoft Store 下載 Bicasa（v0.3.3）",
       "nav.features": "功能亮點",
       "nav.download": "下載安裝",
       "nav.changelog": "更新紀錄",
@@ -410,8 +415,9 @@
       "hero.subtitle":
         "致敬經典 Picasa 的輕快直覺體驗，在數千個資料夾之間秒速瀏覽，搭配可選離線 AI 人臉辨識與非破壞性編輯——每一張照片永遠只留在你自己的硬碟裡。",
       "hero.ctaDownload": "下載 Windows 版（v0.3.4）",
-      "hero.ctaStore": "Microsoft Store（即將上架）",
-      "hero.meta": "提供 .msi 與 setup.exe（64-bit x64）· 無須註冊帳號",
+      "hero.ctaStore": "Microsoft Store（v0.3.3）",
+      "hero.meta":
+        "提供 Microsoft Store 官方簽章版（v0.3.3）與直連 .msi / setup.exe（v0.3.4, x64）· 無須註冊帳號",
 
       /* Home — Mockup Window */
       "mock.root": "全部媒體",
@@ -447,21 +453,21 @@
       "features.desc":
         "從原生 Rust 並行掃描、暗房視覺層級到零遙測架構，每個細節都以保護與快速瀏覽你的回憶為核心。",
 
-      "feat1.title": "NAS 大圖庫極速瀏覽",
+      "feat1.title": "專為大型本機與 NAS 圖庫打造",
       "feat1.desc":
-        "目錄樹懶載入搭配本地 SSD WebP 縮圖快取，2,300+ 個資料夾秒開不卡頓，告別啟動凍結。",
-      "feat2.title": "100% 離線 AI 人臉辨識",
+        "目錄樹懶載入搭配本地 SSD WebP 縮圖快取，2,300+ 個 NAS／網路磁碟資料夾秒開不卡頓。外接碟或 NAS 離線時絕不刪除索引，並支援安全重新定位，完整保留所有人臉與收藏紀錄。",
+      "feat2.title": "100% 離線本機 AI 人臉辨識",
       "feat2.desc":
-        "選用式本機推論，支援 AMD / NVIDIA / Intel DirectML GPU 加速與純 CPU 自動降級；支援多人合照交集（AND）與聯集（OR）篩選。",
-      "feat3.title": "非破壞性編輯與結構化匯出",
+        "按需下載、純本機推論，免帳號、不上傳雲端、無張數與訂閱限制。原生透過 DirectML 加速 AMD / NVIDIA / Intel 顯卡並支援純 CPU 瀏覽讓位，輕鬆以多人交集（AND）／聯集（OR）找出合照。",
+      "feat3.title": "不鎖資料夾、非破壞性編輯與安全匯出",
       "feat3.desc":
-        "內建裁切與旋轉拉直，絕不靜默覆寫原檔；跨資料夾篩選結果可批次匯出至本機磁碟並完整保留原始目錄結構。",
-      "feat4.title": "外掛式特殊格式解碼",
+        "維持原始資料夾結構、絕不鎖進封閉專有檔案庫，隨時可於檔案總管開啟。內建裁切與拉直預設不覆寫原檔；篩選結果可一鍵保留目錄結構安全匯出至本機或隨身碟（防呆不寫回 NAS）。",
+      "feat4.title": "輕量原生核心與外掛式格式擴充",
       "feat4.desc":
-        "原生極速支援常見圖片與 MP4 / WebM 影片，並可選裝外掛擴充 HEIC、RAW 與 FFmpeg 舊格式影片解碼。",
-      "feat5.title": "純本機零遙測隱私",
+        "原生 Rust 核心極速解碼常見圖片與 MP4 / WebM 影片，不讓安裝包膨脹；需要時再透過外掛按需擴充 HEIC、RAW 與 FFmpeg 舊格式影片解碼。",
+      "feat5.title": "零遙測隱私與完整資料自主權",
       "feat5.desc":
-        "所有縮圖、索引、編輯紀錄與人臉特徵向量只存在你自己的硬碟；支援透過單一自訂儲存目錄無縫搬移。",
+        "所有索引、縮圖、裁切紀錄與人臉特徵只存在你自己的硬碟；支援透過單一自訂儲存目錄跨磁碟搬移快取與 AI 模型，並內建一鍵安全備份資料庫（bicasa.db）。",
       "feat6.title": "多語系與自訂語言包",
       "feat6.desc":
         "內建繁體中文與英文並自動偵測系統語系，同時開放使用者自行匯入 JSON 自訂語言包。",
@@ -490,7 +496,7 @@
       "download.kicker": "下載與系統需求",
       "download.title": "在 Windows 10 / 11 上簡單安裝。",
       "download.desc":
-        "前往 GitHub Releases 下載最新版本，提供 Windows 安裝檔（.msi）與安裝精靈（setup.exe）。",
+        "可從 Microsoft Store 安裝微軟官方數位簽章版（目前為 v0.3.3），或前往 GitHub Releases 下載最新 v0.3.4 安裝檔（.msi / setup.exe）。",
 
       "req.title": "系統需求",
       "req.osLabel": "作業系統",
@@ -516,15 +522,16 @@
       "smart.copy": "複製指令",
       "smart.copied": "已複製",
       "smart.foot":
-        "確認校驗碼完全相符後，點擊提示視窗中的「其他資訊 → 仍要執行」即可繼續安裝。未來正式上架 Microsoft Store 後，將提供微軟官方數位簽章版本。",
+        "確認校驗碼完全相符後，點擊提示視窗中的「其他資訊 → 仍要執行」即可繼續安裝。若不想遇到 SmartScreen 提示，也可直接從 Microsoft Store 安裝微軟官方數位簽章版本（目前為 v0.3.3，v0.3.4 更新審核中）。",
       "download.ctaPrimary": "選擇安裝檔並下載（v0.3.4）",
+      "download.ctaStore": "前往 Microsoft Store（v0.3.3）",
       "download.ctaAllReleases": "查看 GitHub Releases",
       "download.ctaPrivacy": "檢視隱私權政策",
 
       /* Download Selection Page */
       "dl.title": "下載 Bicasa",
       "dl.lead":
-        "請選擇適合你的 Windows 安裝檔版本。所有檔案皆直接由公開的 GitHub Releases 提供下載。",
+        "請選擇適合你的 Windows 安裝方式。直連安裝檔皆由公開的 GitHub Releases 提供（v0.3.4），亦可從 Microsoft Store 安裝微軟官方數位簽章版本（目前為 v0.3.3）。",
       "dl.metaVerLabel": "目前版本：",
       "dl.metaVer": "v0.3.4",
       "dl.metaPlatformLabel": "支援平台：",
@@ -554,7 +561,8 @@
       "dl.opt3.size": "檔案大小：24.3 MB · 64-bit x64",
       "dl.opt3.btn": "下載 en-US.msi",
 
-      "dl.storeNote": "微軟官方簽章版本，支援系統自動更新",
+      "dl.storeNote":
+        "微軟官方數位簽章，支援系統自動更新 · 目前為 v0.3.3（v0.3.4 更新審核中）",
       "dl.allVersions": "前往 GitHub 查看所有歷史版本與更新紀錄",
 
       "dl.checksum.title": "SHA-256 校驗碼與驗證",
