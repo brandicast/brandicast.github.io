@@ -39,7 +39,7 @@
       "aria.langSwitch": "Language switcher",
       "aria.themeToggle": "Switch between warm-slate dark and daylight light theme",
       "aria.menuOpen": "Toggle navigation menu",
-      "aria.storeLink": "Get Bicasa on Microsoft Store (v0.3.3)",
+      "aria.storeLink": "Get Bicasa on Microsoft Store (v0.3.4)",
       "nav.features": "Features",
       "nav.download": "Download",
       "nav.changelog": "Changelog",
@@ -60,9 +60,9 @@
       "hero.subtitle":
         "Inspired by classic Picasa, Bicasa delivers instant browsing across thousands of folders, optional offline AI face recognition, and non-destructive editing — keeping every photo strictly on your own drives.",
       "hero.ctaDownload": "Download for Windows (v0.3.4)",
-      "hero.ctaStore": "Microsoft Store (v0.3.3)",
+      "hero.ctaStore": "Microsoft Store (v0.3.4)",
       "hero.meta":
-        "Microsoft Store (signed v0.3.3) · Direct .msi / setup.exe (v0.3.4, x64) · No account required",
+        "Microsoft Store (signed v0.3.4) · Direct .msi / setup.exe (v0.3.4, x64) · No account required",
 
       /* Home — Mockup Window */
       "mock.root": "All Media",
@@ -142,7 +142,7 @@
       "download.kicker": "Download & Requirements",
       "download.title": "Simple setup on Windows 10 and 11.",
       "download.desc":
-        "Install the officially Microsoft-signed version from the Microsoft Store (currently v0.3.3), or grab the latest v0.3.4 installer (.msi / setup.exe) from GitHub Releases.",
+        "Install the officially Microsoft-signed v0.3.4 version from the Microsoft Store, or grab the direct v0.3.4 installer (.msi / setup.exe) from GitHub Releases.",
 
       "req.title": "System Requirements",
       "req.osLabel": "Operating System",
@@ -168,16 +168,16 @@
       "smart.copy": "Copy",
       "smart.copied": "Copied",
       "smart.foot":
-        "After confirming the hash matches, click “More info → Run anyway” to proceed. Prefer zero SmartScreen prompts? Install the officially Microsoft-signed version from the Microsoft Store (currently v0.3.3; v0.3.4 update in review).",
+        "After confirming the hash matches, click “More info → Run anyway” to proceed. Prefer zero SmartScreen prompts? Install the officially Microsoft-signed v0.3.4 version from the Microsoft Store.",
       "download.ctaPrimary": "Choose Installer & Download (v0.3.4)",
-      "download.ctaStore": "Get on Microsoft Store (v0.3.3)",
+      "download.ctaStore": "Get on Microsoft Store (v0.3.4)",
       "download.ctaAllReleases": "View GitHub Releases",
       "download.ctaPrivacy": "Read Privacy Policy",
 
       /* Download Selection Page */
       "dl.title": "Download Bicasa",
       "dl.lead":
-        "Choose the Windows installer package that fits your preference. Every direct installer is served from GitHub Releases (v0.3.4), or install the officially signed build from the Microsoft Store (currently v0.3.3).",
+        "Choose the Windows installer package that fits your preference. Every direct installer is served from GitHub Releases (v0.3.4), or install the officially signed v0.3.4 build from the Microsoft Store.",
       "dl.metaVerLabel": "Version:",
       "dl.metaVer": "v0.3.4",
       "dl.metaPlatformLabel": "Platform:",
@@ -208,7 +208,7 @@
       "dl.opt3.btn": "Download en-US.msi",
 
       "dl.storeNote":
-        "Officially Microsoft-signed with OS auto-updates · Currently v0.3.3 (v0.3.4 update in review)",
+        "Officially Microsoft-signed v0.3.4 with OS auto-updates",
       "dl.allVersions": "View all versions & release notes on GitHub",
 
       "dl.checksum.title": "SHA-256 Checksums & Verification",
@@ -394,7 +394,7 @@
       "aria.langSwitch": "語言切換",
       "aria.themeToggle": "切換暖灰深色與日光淺色佈景",
       "aria.menuOpen": "展開或收合導覽選單",
-      "aria.storeLink": "前往 Microsoft Store 下載 Bicasa（v0.3.3）",
+      "aria.storeLink": "前往 Microsoft Store 下載 Bicasa（v0.3.4）",
       "nav.features": "功能亮點",
       "nav.download": "下載安裝",
       "nav.changelog": "更新紀錄",
@@ -415,9 +415,9 @@
       "hero.subtitle":
         "致敬經典 Picasa 的輕快直覺體驗，在數千個資料夾之間秒速瀏覽，搭配可選離線 AI 人臉辨識與非破壞性編輯——每一張照片永遠只留在你自己的硬碟裡。",
       "hero.ctaDownload": "下載 Windows 版（v0.3.4）",
-      "hero.ctaStore": "Microsoft Store（v0.3.3）",
+      "hero.ctaStore": "Microsoft Store（v0.3.4）",
       "hero.meta":
-        "提供 Microsoft Store 官方簽章版（v0.3.3）與直連 .msi / setup.exe（v0.3.4, x64）· 無須註冊帳號",
+        "提供 Microsoft Store 官方簽章版（v0.3.4）與直連 .msi / setup.exe（v0.3.4, x64）· 無須註冊帳號",
 
       /* Home — Mockup Window */
       "mock.root": "全部媒體",
@@ -496,7 +496,7 @@
       "download.kicker": "下載與系統需求",
       "download.title": "在 Windows 10 / 11 上簡單安裝。",
       "download.desc":
-        "可從 Microsoft Store 安裝微軟官方數位簽章版（目前為 v0.3.3），或前往 GitHub Releases 下載最新 v0.3.4 安裝檔（.msi / setup.exe）。",
+        "可從 Microsoft Store 安裝微軟官方數位簽章版（v0.3.4），或前往 GitHub Releases 下載直連 v0.3.4 安裝檔（.msi / setup.exe）。",
 
       "req.title": "系統需求",
       "req.osLabel": "作業系統",
@@ -522,16 +522,16 @@
       "smart.copy": "複製指令",
       "smart.copied": "已複製",
       "smart.foot":
-        "確認校驗碼完全相符後，點擊提示視窗中的「其他資訊 → 仍要執行」即可繼續安裝。若不想遇到 SmartScreen 提示，也可直接從 Microsoft Store 安裝微軟官方數位簽章版本（目前為 v0.3.3，v0.3.4 更新審核中）。",
+        "確認校驗碼完全相符後，點擊提示視窗中的「其他資訊 → 仍要執行」即可繼續安裝。若不想遇到 SmartScreen 提示，也可直接從 Microsoft Store 安裝微軟官方數位簽章版本（v0.3.4）。",
       "download.ctaPrimary": "選擇安裝檔並下載（v0.3.4）",
-      "download.ctaStore": "前往 Microsoft Store（v0.3.3）",
+      "download.ctaStore": "前往 Microsoft Store（v0.3.4）",
       "download.ctaAllReleases": "查看 GitHub Releases",
       "download.ctaPrivacy": "檢視隱私權政策",
 
       /* Download Selection Page */
       "dl.title": "下載 Bicasa",
       "dl.lead":
-        "請選擇適合你的 Windows 安裝方式。直連安裝檔皆由公開的 GitHub Releases 提供（v0.3.4），亦可從 Microsoft Store 安裝微軟官方數位簽章版本（目前為 v0.3.3）。",
+        "請選擇適合你的 Windows 安裝方式。直連安裝檔皆由公開的 GitHub Releases 提供（v0.3.4），亦可從 Microsoft Store 安裝微軟官方數位簽章版本（v0.3.4）。",
       "dl.metaVerLabel": "目前版本：",
       "dl.metaVer": "v0.3.4",
       "dl.metaPlatformLabel": "支援平台：",
@@ -562,7 +562,7 @@
       "dl.opt3.btn": "下載 en-US.msi",
 
       "dl.storeNote":
-        "微軟官方數位簽章，支援系統自動更新 · 目前為 v0.3.3（v0.3.4 更新審核中）",
+        "微軟官方數位簽章版（v0.3.4），支援系統自動更新",
       "dl.allVersions": "前往 GitHub 查看所有歷史版本與更新紀錄",
 
       "dl.checksum.title": "SHA-256 校驗碼與驗證",
