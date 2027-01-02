@@ -39,9 +39,66 @@
 
   window.BICASA_RELEASES = [
     {
+      version: "v0.4.0",
+      date: "2027-01-03",
+      isLatest: true,
+      githubReleaseUrl: "https://github.com/brandicast/bicasa/releases/tag/v0.4.0",
+      items: [
+        {
+          type: "added",
+          text: {
+            en: "Custom virtual albums (create, rename, delete, add/remove items without moving or duplicating originals), plus person favorites.",
+            "zh-TW": "新增自訂虛擬相簿（建立、重新命名、刪除、加入／移出項目，完全不搬動或複製原檔），並支援人物珍藏標記。"
+          }
+        },
+        {
+          type: "added",
+          text: {
+            en: "Offline curated memories hub: On This Day, People Highlights, Rediscover, and seasonal Year in Review (12/20–01/10) with quality filtering, anti-burst deduplication, one-click shuffle, Save as Album, and independent local sort overrides.",
+            "zh-TW": "新增離線精選回顧中心：歷史上的今天、人物精選、重溫那段時光與跨年限定年度回顧（12/20–01/10），內建畫質篩選、連拍去重、一鍵換一批、另存相簿與獨立區域排序。"
+          }
+        },
+        {
+          type: "added",
+          text: {
+            en: "Global Ctrl/Shift multi-select across library views with a floating batch action bar (favorite, add to album, export), plus native multi-file drag out to external apps.",
+            "zh-TW": "全圖庫支援 Ctrl／Shift 複選與浮動批次操作條（批次最愛、加入相簿、匯出），並支援多檔直接拖曳至外部程式。"
+          }
+        },
+        {
+          type: "added",
+          text: {
+            en: "Batch export now offers both flat and folder-preserving (preserve_tree) modes with case-insensitive collision guards.",
+            "zh-TW": "批次匯出支援「保留相對目錄」與「扁平匯出」雙模式，並內建大小寫不敏感檔名碰撞防護。"
+          }
+        },
+        {
+          type: "improved",
+          text: {
+            en: "Major TB-scale library & NAS performance upgrade (DB Migration v6): reworked SQLite covering indexes eliminate page thrashing, decoupled face clustering runs in small 48-face batches with f32 math and browse/delete guards, plus per-NAS concurrency throttling and two-phase non-blocking background indexing with instant honest stop controls.",
+            "zh-TW": "TB 級大圖庫與 NAS 效能大升級（資料庫 Migration v6）：重構 SQLite 覆蓋索引根治頁抖動、分群改採 48 張小批次與 f32 向量計算並強化讓位與刪人防呆，搭配每 NAS 併發限流、雙階段非阻塞背景索引與誠實即時停止控制。"
+          }
+        },
+        {
+          type: "fixed",
+          text: {
+            en: "Fixed double-click opening delay and jump-to-top scrolling during person merges: async-ified 16+ DB/disk read commands, horizontally virtualized the Lightbox filmstrip, stabilized person/album headers, and added a unified return stack (reopens the inspected photo when returning).",
+            "zh-TW": "修正人物列表合併捲動跳頂與雙擊開圖遲滯問題：16 支以上讀取指令全面非同步化、Lightbox 底部膠捲列水平虛擬化、固定人物／相簿標題列，並實作通用脈絡返回堆疊（返回可重開原檢視照片）。"
+          }
+        },
+        {
+          type: "improved",
+          text: {
+            en: "UX polish across the app: 100% full-frame default crop editor with layered handles and fading rule-of-thirds guides, flicker-free theme preload, dedicated About tab in Settings, dual-orbit loader animations, resume-scan total progress bar, and refreshed warm-slate installer artwork. Recommended memory: 4 GB+ RAM for everyday browsing, 8 GB+ RAM (16 GB+ ideal) for offline AI face recognition or TB-scale / 100k+ photo libraries.",
+            "zh-TW": "全面 UX 打磨：裁切器預設 100% 滿版與分層把柄／淡出九宮格、零閃爍主題預載、設定頁獨立「關於」分頁、雙星軌道載入動畫、人臉斷點續掃總進度條與暖灰光圈安裝精靈圖檔。系統記憶體建議：一般瀏覽 4 GB+ RAM；啟用離線 AI 人臉辨識或 TB 級／數十萬張圖庫建議 8 GB+ RAM（16 GB+ 體驗更佳）。"
+          }
+        }
+      ]
+    },
+    {
       version: "v0.3.4",
       date: "2026-12-30",
-      isLatest: true,
+      isLatest: false,
       githubReleaseUrl: "https://github.com/brandicast/bicasa/releases/tag/v0.3.4",
       items: [
         {
